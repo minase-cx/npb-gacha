@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <meta name="description" content="NPB公式サイトの2026年度選手一覧から、ランダムに1人の個人ページへ飛びます。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="プロ野球選手ガチャ｜2026 NPB">
+  <meta property="og:description" content="リンクを踏むと、2026年度のNPB選手の誰か1人にランダムで飛ばされます。">
+  <meta property="og:url" content="https://minase-cx.github.io/npb-gacha/">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#14243b">
+  <title>プロ野球選手ガチャ | 2026 NPB</title>
+  <style>
+    :root{color-scheme:dark;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif}
+    body{min-height:100svh;margin:0;display:grid;place-items:center;background:#14243b;color:white}
+    main{max-width:32rem;padding:2rem;text-align:center}h1{font-size:1.6rem}p{line-height:1.8;color:#dce4ee}
+    a{color:#b0deff}button{font:inherit;padding:.8rem 1.4rem;border:0;border-radius:999px;cursor:pointer}
+    #retry{display:none}
+  </style>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>⚾ プロ野球選手ガチャ</h1>
+    <p id="status" role="status" aria-live="polite">選手を抽選しています…</p>
+    <button id="retry" type="button">もう一度試す</button>
+    <p><small>非公式ファン制作。<a href="https://npb.jp/bis/teams/">NPB公式の2026年度選手一覧</a>に掲載された選手を対象とします。</small></p>
+  </main>
+</body>
+</html>
