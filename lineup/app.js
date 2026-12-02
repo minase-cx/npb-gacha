@@ -1,4 +1,4 @@
-import { drawLineup, positions } from './draw.js';
+import { drawLineup, positions } from './draw.js?v=3';
 
 const status = document.querySelector('#status');
 const sourceNote = document.querySelector('#source-note');
@@ -40,19 +40,33 @@ function redraw() {
   result = drawLineup(players);
   if (!result) {
     status.textContent = '全守備位置を満たせる選手データがありません。';
-    draw.disabled = true;
-    share.disabled = true;
+    players = undefined;
     return;
   }
-  order.replaceChildren(...result.slice(0, 9).map((player, i) => rowFor(player, i + 1)));
-  starter.replaceChildren(rowFor(result[9], '—'));
+  order.textContent = '';
+  starter.textContent = '';
+  order.append(...result.slice(0, 9).map((player, i) => rowFor(player, i + 1)));
+  starter.append(rowFor(result[9], '—'));
   table.hidden = false;
   share.hidden = false;
   draw.textContent = 'スタメンを再抽選';
   status.textContent = firstDraw ? 'スタメンを抽選しました。' : 'スタメンを再抽選しました。';
 }
 
-draw.addEventListener('click', redraw);
+draw.addEventListener('click', async () => {
+  draw.disabled = true;
+  try {
+    if (!players) {
+      status.textContent = '選手データを読み込んでいます。';
+      await loadPlayers();
+    }
+    redraw();
+  } catch {
+    status.textContent = '選手データを読み込めませんでした。もう一度ガチャをひいてください。';
+  } finally {
+    draw.disabled = false;
+  }
+});
 share.addEventListener('click', () => {
   const text = ['プロ野球スタメンガチャ', ...result.map((player, i) =>
     [i === 9 ? '先発' : i + 1, player.pos === '投' ? '' : positions[player.pos],
@@ -61,14 +75,19 @@ share.addEventListener('click', () => {
   window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(text), '_blank', 'noopener');
 });
 
-try {
-  const response = await fetch('./players.json', { cache: 'no-cache' });
-  if (!response.ok) throw new Error(`HTTP ${response.status}`);
-  const data = await response.json();
-  players = data.players.filter(player => !player.development);
-  draw.disabled = false;
-  status.textContent = '';
-  sourceNote.textContent = `${data.first_record_season}〜${data.season}年の試合記録・対象選手${players.length}人`;
-} catch {
-  status.textContent = '選手データを読み込めませんでした。時間をおいてページを再読み込みしてください。';
+async function loadPlayers() {
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 10000);
+  try {
+    const response = await fetch('./players.json', {
+      cache: 'no-cache',
+      signal: controller.signal,
+    });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const data = await response.json();
+    players = data.players.filter(player => !player.development);
+    sourceNote.textContent = `${data.first_record_season}〜${data.season}年の試合記録・対象選手${players.length}人`;
+  } finally {
+    clearTimeout(timeout);
+  }
 }

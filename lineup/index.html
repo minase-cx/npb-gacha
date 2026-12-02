@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>プロ野球スタメンガチャ</title>
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.js"></script>
+  <link rel="stylesheet" href="./style.css?v=3">
+  <script type="module" src="./app.js?v=3"></script>
 </head>
 <body>
   <main>
@@ -14,10 +14,10 @@
         <h1 id="title">プロ野球スタメンガチャ</h1>
         <p class="format">12球団混合 <span>／</span> DH制</p>
       </header>
-      <p id="status" role="status">選手データを読み込んでいます。</p>
+      <p id="status" role="status"></p>
       <div class="actions">
-        <button id="draw" disabled>ガチャをひく</button>
-        <button id="share" hidden>Xで共有</button>
+        <button id="draw" type="button">ガチャをひく</button>
+        <button id="share" type="button" hidden>Xで共有</button>
       </div>
       <table id="lineup-table" aria-label="スターティングオーダー" hidden>
         <thead>
