@@ -1,4 +1,4 @@
-import { drawLineup, playersForLeague, positions } from './draw.js?v=4';
+import { drawLineup, playersForLeague, positions } from './draw.js?v=5';
 
 const status = document.querySelector('#status');
 const sourceNote = document.querySelector('#source-note');
@@ -16,6 +16,7 @@ let result;
 
 function rowFor(player, battingOrder) {
   const row = document.createElement('tr');
+  row.style.setProperty("--reveal-delay", `${(Number(battingOrder) || 10) * 42}ms`);
   const number = document.createElement('th');
   number.scope = 'row';
   number.textContent = battingOrder;
