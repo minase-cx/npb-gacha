@@ -12,7 +12,7 @@ test('official dataset covers all 12 teams with unique IDs and a playable pool',
   assert.equal(new Set(players.map(player => player.team)).size, 12);
   assert.equal(ids.size, players.length);
   assert.ok(gameCount > 0);
-  assert.ok(players.some(player => player.development));
+  assert.ok(players.every(player => !player.development));
   for (const player of players) {
     assert.match(player.id, /^\d+$/);
     assert.ok(player.name && player.team);
@@ -27,23 +27,20 @@ test('500 lineups use every slot once, without duplicates or unsupported positio
     return seed / 2 ** 32;
   };
   const lineups = new Set();
-  let drewDevelopmentPlayer = false;
   for (let i = 0; i < 500; i++) {
     const result = drawLineup(players, random);
     assert.equal(result.length, 10);
     assert.equal(result[9].pos, '投');
     assert.equal(new Set(result.map(player => player.id)).size, 10);
     assert.deepEqual(new Set(result.map(player => player.pos)), new Set(Object.keys(positions)));
-    for (const { id, pos, development } of result) {
+    for (const { id, pos } of result) {
       const player = ids.get(id);
       if (pos === '指') assert.notEqual(player.kind, '投手');
       else assert.ok(player.positions.includes(pos));
-      drewDevelopmentPlayer ||= development;
     }
     lineups.add(result.map(player => player.id).join(','));
   }
   assert.ok(lineups.size > 1);
-  assert.ok(drewDevelopmentPlayer);
 });
 
 test('reassigns a multi-position player when two slots draw the same candidate', () => {

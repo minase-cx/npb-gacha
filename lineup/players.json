@@ -8,7 +8,6 @@
       "name": "高橋 昂也",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -18,31 +17,8 @@
       "name": "東浜 巨",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
-      ]
-    },
-    {
-      "id": "01005150",
-      "name": "澤田 遥斗",
-      "team": "埼玉西武ライオンズ",
-      "kind": "外野手",
-      "development": true,
-      "positions": [
-        "左"
-      ]
-    },
-    {
-      "id": "01005152",
-      "name": "杉山 諒",
-      "team": "千葉ロッテマリーンズ",
-      "kind": "外野手",
-      "development": true,
-      "positions": [
-        "中",
-        "右",
-        "左"
       ]
     },
     {
@@ -50,7 +26,6 @@
       "name": "田中 晴也",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -60,7 +35,6 @@
       "name": "鈴木 叶",
       "team": "東京ヤクルトスワローズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -70,7 +44,6 @@
       "name": "池田 隆英",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -78,7 +51,6 @@
       "name": "石川 慎吾",
       "team": "千葉ロッテマリーンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "右",
         "左"
@@ -89,7 +61,6 @@
       "name": "泉 圭輔",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -99,7 +70,6 @@
       "name": "石塚 綜一郎",
       "team": "福岡ソフトバンクホークス",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "一",
         "右",
@@ -112,7 +82,6 @@
       "name": "飯田 琉斗",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -122,7 +91,6 @@
       "name": "有薗 直輝",
       "team": "北海道日本ハムファイターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -134,7 +102,6 @@
       "name": "石黒 佑弥",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -144,7 +111,6 @@
       "name": "西野 勇士",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -154,7 +120,6 @@
       "name": "庄子 雄大",
       "team": "福岡ソフトバンクホークス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -166,7 +131,6 @@
       "name": "谷端 将伍",
       "team": "阪神タイガース",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -178,7 +142,6 @@
       "name": "達 孝太",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -188,7 +151,6 @@
       "name": "植田 海",
       "team": "阪神タイガース",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "中",
         "二",
@@ -201,7 +163,6 @@
       "name": "大島 洋平",
       "team": "中日ドラゴンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -209,22 +170,10 @@
       ]
     },
     {
-      "id": "01305150",
-      "name": "今坂 幸暉",
-      "team": "オリックス・バファローズ",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "三",
-        "二"
-      ]
-    },
-    {
       "id": "01305152",
       "name": "エドポロ ケイン",
       "team": "北海道日本ハムファイターズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右"
@@ -235,7 +184,6 @@
       "name": "井上 朋也",
       "team": "横浜DeNAベイスターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -249,7 +197,6 @@
       "name": "大津 亮介",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -259,7 +206,6 @@
       "name": "野間 峻祥",
       "team": "広島東洋カープ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -271,7 +217,6 @@
       "name": "林 晃汰",
       "team": "広島東洋カープ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -284,7 +229,6 @@
       "name": "田中 陽翔",
       "team": "東京ヤクルトスワローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -296,7 +240,6 @@
       "name": "西川 篤夢",
       "team": "広島東洋カープ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "遊"
       ]
@@ -306,7 +249,6 @@
       "name": "片山 楽生",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -316,7 +258,6 @@
       "name": "大関 友久",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -326,7 +267,6 @@
       "name": "岡村 了樹",
       "team": "千葉ロッテマリーンズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -336,7 +276,6 @@
       "name": "上川畑 大悟",
       "team": "北海道日本ハムファイターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -348,7 +287,6 @@
       "name": "平沼 翔太",
       "team": "オリックス・バファローズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -362,7 +300,6 @@
       "name": "増田 陸",
       "team": "読売ジャイアンツ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -370,21 +307,10 @@
       ]
     },
     {
-      "id": "01605150",
-      "name": "西川 歩",
-      "team": "読売ジャイアンツ",
-      "kind": "投手",
-      "development": true,
-      "positions": [
-        "投"
-      ]
-    },
-    {
       "id": "01605152",
       "name": "冨士 隼斗",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -394,7 +320,6 @@
       "name": "栗原 陵矢",
       "team": "福岡ソフトバンクホークス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -406,21 +331,8 @@
       "name": "古賀 優大",
       "team": "東京ヤクルトスワローズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
-      ]
-    },
-    {
-      "id": "01705150",
-      "name": "岸本 佑也",
-      "team": "東北楽天ゴールデンイーグルス",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "三",
-        "二",
-        "遊"
       ]
     },
     {
@@ -428,7 +340,6 @@
       "name": "窪田 洋祐",
       "team": "オリックス・バファローズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -440,7 +351,6 @@
       "name": "桐敷 拓馬",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -450,7 +360,6 @@
       "name": "宮本 丈",
       "team": "東京ヤクルトスワローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "二",
@@ -463,7 +372,6 @@
       "name": "藤田 琉生",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -473,7 +381,6 @@
       "name": "武藤 敦貴",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -485,7 +392,6 @@
       "name": "増居 翔太",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -495,7 +401,6 @@
       "name": "藤原 大翔",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -505,7 +410,6 @@
       "name": "澤田 圭佑",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -513,7 +417,6 @@
       "name": "清水 達也",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -523,7 +426,6 @@
       "name": "鈴木 翔天",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -531,20 +433,8 @@
       "name": "平良 拳太郎",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
-      ]
-    },
-    {
-      "id": "01905150",
-      "name": "ザイレン",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "一",
-        "三"
       ]
     },
     {
@@ -552,7 +442,6 @@
       "name": "黒川 史陽",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -564,7 +453,6 @@
       "name": "櫻井 ユウヤ",
       "team": "千葉ロッテマリーンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二"
@@ -575,25 +463,15 @@
       "name": "ボイト",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一"
       ]
-    },
-    {
-      "id": "03005152",
-      "name": "モーレ",
-      "team": "埼玉西武ライオンズ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "03005159",
       "name": "ロドリゲス",
       "team": "中日ドラゴンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -605,7 +483,6 @@
       "name": "山本 拓実",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -613,7 +490,6 @@
       "name": "森 駿太",
       "team": "中日ドラゴンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三"
       ]
@@ -623,21 +499,8 @@
       "name": "山瀬 慎之助",
       "team": "読売ジャイアンツ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
-      ]
-    },
-    {
-      "id": "03105152",
-      "name": "山﨑 照英",
-      "team": "阪神タイガース",
-      "kind": "外野手",
-      "development": true,
-      "positions": [
-        "中",
-        "二",
-        "遊"
       ]
     },
     {
@@ -645,7 +508,6 @@
       "name": "村松 開人",
       "team": "中日ドラゴンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "遊"
       ]
@@ -655,7 +517,6 @@
       "name": "松本 健吾",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -665,7 +526,6 @@
       "name": "吉納 翼",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "右",
         "左"
@@ -676,7 +536,6 @@
       "name": "山﨑 伊織",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -686,7 +545,6 @@
       "name": "ドリス",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -694,7 +552,6 @@
       "name": "リチャード",
       "team": "読売ジャイアンツ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三"
@@ -705,7 +562,6 @@
       "name": "辰己 涼介",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右"
@@ -716,7 +572,6 @@
       "name": "佐々木 泰",
       "team": "広島東洋カープ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -730,7 +585,6 @@
       "name": "坂本 裕哉",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -738,7 +592,6 @@
       "name": "島田 舜也",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -748,7 +601,6 @@
       "name": "近藤 廉",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -756,7 +608,6 @@
       "name": "代木 大和",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -766,7 +617,6 @@
       "name": "平良 竜哉",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -779,7 +629,6 @@
       "name": "進藤 勇也",
       "team": "北海道日本ハムファイターズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -789,7 +638,6 @@
       "name": "田中 将大",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -799,7 +647,6 @@
       "name": "谷川原 健太",
       "team": "福岡ソフトバンクホークス",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -808,21 +655,10 @@
       ]
     },
     {
-      "id": "11215150",
-      "name": "澁谷 純希",
-      "team": "北海道日本ハムファイターズ",
-      "kind": "投手",
-      "development": true,
-      "positions": [
-        "投"
-      ]
-    },
-    {
       "id": "11215151",
       "name": "髙部 瑛斗",
       "team": "千葉ロッテマリーンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -834,7 +670,6 @@
       "name": "髙橋 快秀",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -842,7 +677,6 @@
       "name": "髙木 翔斗",
       "team": "広島東洋カープ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -852,7 +686,6 @@
       "name": "高見澤 郁魅",
       "team": "横浜DeNAベイスターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -865,7 +698,6 @@
       "name": "石田 健大",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -873,7 +705,6 @@
       "name": "伊藤 大晟",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -883,7 +714,6 @@
       "name": "五十幡 亮汰",
       "team": "北海道日本ハムファイターズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -895,7 +725,6 @@
       "name": "イヒネ イツア",
       "team": "福岡ソフトバンクホークス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -908,7 +737,6 @@
       "name": "床田 寛樹",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -918,7 +746,6 @@
       "name": "竹田 祐",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -928,15 +755,6 @@
       "name": "津留﨑 大成",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
-      "positions": []
-    },
-    {
-      "id": "11415152",
-      "name": "中沢 匠磨",
-      "team": "東北楽天ゴールデンイーグルス",
-      "kind": "投手",
-      "development": true,
       "positions": []
     },
     {
@@ -944,7 +762,6 @@
       "name": "名原 典彦",
       "team": "広島東洋カープ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -956,7 +773,6 @@
       "name": "津田 淳哉",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -964,7 +780,6 @@
       "name": "大城 滉二",
       "team": "オリックス・バファローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -977,7 +792,6 @@
       "name": "大野 雄大",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -987,7 +801,6 @@
       "name": "小川 泰弘",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -997,7 +810,6 @@
       "name": "小島 和哉",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -1007,7 +819,6 @@
       "name": "岡 大海",
       "team": "千葉ロッテマリーンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "中",
@@ -1020,7 +831,6 @@
       "name": "江原 雅裕",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -1030,7 +840,6 @@
       "name": "大塚 瑠晏",
       "team": "北海道日本ハムファイターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -1042,7 +851,6 @@
       "name": "門脇 誠",
       "team": "読売ジャイアンツ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -1054,25 +862,15 @@
       "name": "大山 凌",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
-    },
-    {
-      "id": "11615152",
-      "name": "林 燦",
-      "team": "読売ジャイアンツ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "11615155",
       "name": "野村 勇",
       "team": "福岡ソフトバンクホークス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -1085,7 +883,6 @@
       "name": "橋本 星哉",
       "team": "東京ヤクルトスワローズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -1098,7 +895,6 @@
       "name": "西舘 昂汰",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -1108,7 +904,6 @@
       "name": "川瀬 晃",
       "team": "福岡ソフトバンクホークス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -1117,21 +912,10 @@
       ]
     },
     {
-      "id": "11715150",
-      "name": "川勝 空人",
-      "team": "北海道日本ハムファイターズ",
-      "kind": "投手",
-      "development": true,
-      "positions": [
-        "投"
-      ]
-    },
-    {
       "id": "11715153",
       "name": "小川 龍成",
       "team": "千葉ロッテマリーンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "二",
         "遊"
@@ -1142,7 +926,6 @@
       "name": "川村 友斗",
       "team": "福岡ソフトバンクホークス",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -1154,7 +937,6 @@
       "name": "宗 佑磨",
       "team": "オリックス・バファローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三"
       ]
@@ -1164,7 +946,6 @@
       "name": "堀内 謙伍",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -1174,7 +955,6 @@
       "name": "星 知弥",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -1182,7 +962,6 @@
       "name": "増田 珠",
       "team": "東京ヤクルトスワローズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "中",
@@ -1195,7 +974,6 @@
       "name": "万波 中正",
       "team": "北海道日本ハムファイターズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -1207,7 +985,6 @@
       "name": "廣澤 優",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -1215,7 +992,6 @@
       "name": "北斗",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -1225,7 +1001,6 @@
       "name": "福永 奨",
       "team": "オリックス・バファローズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -1235,7 +1010,6 @@
       "name": "福島 圭音",
       "team": "阪神タイガース",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -1247,7 +1021,6 @@
       "name": "齋藤 綱記",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -1255,7 +1028,6 @@
       "name": "坂本 誠志郎",
       "team": "阪神タイガース",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -1265,7 +1037,6 @@
       "name": "坂倉 将吾",
       "team": "広島東洋カープ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -1273,27 +1044,10 @@
       ]
     },
     {
-      "id": "11915150",
-      "name": "熊谷 太雅",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "投手",
-      "development": true,
-      "positions": []
-    },
-    {
-      "id": "11915152",
-      "name": "小宮 悠瞳",
-      "team": "東京ヤクルトスワローズ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
-    },
-    {
       "id": "11915153",
       "name": "木澤 尚文",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -1301,7 +1055,6 @@
       "name": "坂井 陽翔",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -1311,7 +1064,6 @@
       "name": "マルテ",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -1319,7 +1071,6 @@
       "name": "ティマ",
       "team": "読売ジャイアンツ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一"
       ]
@@ -1329,7 +1080,6 @@
       "name": "吉田 輝星",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -1337,27 +1087,13 @@
       "name": "宮原 駿介",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": []
-    },
-    {
-      "id": "13115152",
-      "name": "三上 愛介",
-      "team": "中日ドラゴンズ",
-      "kind": "外野手",
-      "development": true,
-      "positions": [
-        "中",
-        "右",
-        "左"
-      ]
     },
     {
       "id": "13115153",
       "name": "牧 秀悟",
       "team": "横浜DeNAベイスターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "二"
@@ -1368,43 +1104,24 @@
       "name": "前田 悠伍",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
-    },
-    {
-      "id": "13215150",
-      "name": "フェリス",
-      "team": "読売ジャイアンツ",
-      "kind": "外野手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "13315150",
       "name": "山城 航太郎",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
-    },
-    {
-      "id": "13315152",
-      "name": "横山 永遠",
-      "team": "北海道日本ハムファイターズ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "13315153",
       "name": "村上 頌樹",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -1414,7 +1131,6 @@
       "name": "オスナ",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -1424,7 +1140,6 @@
       "name": "渡邉 悠斗",
       "team": "広島東洋カープ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -1432,23 +1147,10 @@
       ]
     },
     {
-      "id": "13515152",
-      "name": "コルニエル",
-      "team": "埼玉西武ライオンズ",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "三",
-        "二",
-        "遊"
-      ]
-    },
-    {
       "id": "13515157",
       "name": "吉田 賢吾",
       "team": "北海道日本ハムファイターズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "一",
         "中",
@@ -1463,7 +1165,6 @@
       "name": "ワォーターズ",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -1475,7 +1176,6 @@
       "name": "能登 嵩都",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -1485,7 +1185,6 @@
       "name": "髙松 渡",
       "team": "埼玉西武ライオンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "中",
@@ -1494,19 +1193,10 @@
       ]
     },
     {
-      "id": "21025150",
-      "name": "塩士 暖",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "投手",
-      "development": true,
-      "positions": []
-    },
-    {
       "id": "21025152",
       "name": "鈴木 豪太",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -1514,7 +1204,6 @@
       "name": "隅田 知一郎",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -1524,7 +1213,6 @@
       "name": "田中 幹也",
       "team": "中日ドラゴンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "二",
         "遊"
@@ -1535,7 +1223,6 @@
       "name": "石井 一成",
       "team": "埼玉西武ライオンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -1547,7 +1234,6 @@
       "name": "石山 泰稚",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -1555,7 +1241,6 @@
       "name": "石伊 雄太",
       "team": "中日ドラゴンズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -1565,17 +1250,6 @@
       "name": "石原 貴規",
       "team": "広島東洋カープ",
       "kind": "捕手",
-      "development": false,
-      "positions": [
-        "捕"
-      ]
-    },
-    {
-      "id": "21125152",
-      "name": "池田 栞太",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "捕手",
-      "development": true,
       "positions": [
         "捕"
       ]
@@ -1585,7 +1259,6 @@
       "name": "池田 来翔",
       "team": "千葉ロッテマリーンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -1598,7 +1271,6 @@
       "name": "石田 裕太郎",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -1608,7 +1280,6 @@
       "name": "西川 遥輝",
       "team": "北海道日本ハムファイターズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "中",
@@ -1621,7 +1292,6 @@
       "name": "中川 虎大",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -1629,25 +1299,15 @@
       "name": "松葉 貴大",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
-    },
-    {
-      "id": "21225150",
-      "name": "鈴木 圭晋",
-      "team": "読売ジャイアンツ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "21225152",
       "name": "田和 廉",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -1655,7 +1315,6 @@
       "name": "大山 悠輔",
       "team": "阪神タイガース",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一"
       ]
@@ -1665,7 +1324,6 @@
       "name": "大城 卓三",
       "team": "読売ジャイアンツ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "一",
         "捕"
@@ -1676,7 +1334,6 @@
       "name": "大盛 穂",
       "team": "広島東洋カープ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右"
@@ -1687,7 +1344,6 @@
       "name": "梅野 隆太郎",
       "team": "阪神タイガース",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -1697,25 +1353,15 @@
       "name": "岩崎 峻典",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
-    },
-    {
-      "id": "21325152",
-      "name": "エミール",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "外野手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "21325153",
       "name": "今川 優馬",
       "team": "北海道日本ハムファイターズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -1727,7 +1373,6 @@
       "name": "大竹 風雅",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -1735,7 +1380,6 @@
       "name": "大野 稼頭央",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -1745,7 +1389,6 @@
       "name": "丸 佳浩",
       "team": "読売ジャイアンツ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -1757,21 +1400,8 @@
       "name": "山川 穂高",
       "team": "福岡ソフトバンクホークス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一"
-      ]
-    },
-    {
-      "id": "21425150",
-      "name": "谷村 剛",
-      "team": "千葉ロッテマリーンズ",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "一",
-        "三",
-        "二"
       ]
     },
     {
@@ -1779,7 +1409,6 @@
       "name": "橋本 侑樹",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -1787,7 +1416,6 @@
       "name": "野上 士耀",
       "team": "オリックス・バファローズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -1797,7 +1425,6 @@
       "name": "中島 大輔",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -1809,7 +1436,6 @@
       "name": "柿沼 友哉",
       "team": "東京ヤクルトスワローズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "一",
         "捕"
@@ -1820,7 +1446,6 @@
       "name": "勝野 昌慶",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -1828,7 +1453,6 @@
       "name": "加治屋 蓮",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -1836,7 +1460,6 @@
       "name": "加藤 響",
       "team": "横浜DeNAベイスターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -1849,7 +1472,6 @@
       "name": "奥村 頼人",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -1857,7 +1479,6 @@
       "name": "塹江 敦哉",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -1867,7 +1488,6 @@
       "name": "廣岡 大志",
       "team": "オリックス・バファローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -1882,7 +1502,6 @@
       "name": "藤嶋 健人",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -1890,7 +1509,6 @@
       "name": "松本 剛",
       "team": "読売ジャイアンツ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -1902,7 +1520,6 @@
       "name": "西川 史礁",
       "team": "千葉ロッテマリーンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -1914,7 +1531,6 @@
       "name": "堀田 賢慎",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -1924,7 +1540,6 @@
       "name": "藤井 健翔",
       "team": "読売ジャイアンツ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三"
       ]
@@ -1934,7 +1549,6 @@
       "name": "樋口 正修",
       "team": "中日ドラゴンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -1950,33 +1564,15 @@
       "name": "齋藤 友貴哉",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
-    },
-    {
-      "id": "21725150",
-      "name": "木下 勇人",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "外野手",
-      "development": true,
-      "positions": []
-    },
-    {
-      "id": "21725152",
-      "name": "河野 優作",
-      "team": "読売ジャイアンツ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "21725155",
       "name": "黒田 将矢",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -1984,7 +1580,6 @@
       "name": "才木 海翔",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -1992,7 +1587,6 @@
       "name": "古謝 樹",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2002,33 +1596,15 @@
       "name": "山﨑 福也",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
-    },
-    {
-      "id": "21825150",
-      "name": "堀江 正太郎",
-      "team": "読売ジャイアンツ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
-    },
-    {
-      "id": "21825152",
-      "name": "松井 蓮太朗",
-      "team": "読売ジャイアンツ",
-      "kind": "捕手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "21825153",
       "name": "平内 龍太",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -2036,7 +1612,6 @@
       "name": "前川 右京",
       "team": "阪神タイガース",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "左"
@@ -2047,7 +1622,6 @@
       "name": "松尾 汐恩",
       "team": "横浜DeNAベイスターズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -2057,7 +1631,6 @@
       "name": "周東 佑京",
       "team": "福岡ソフトバンクホークス",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中"
       ]
@@ -2067,7 +1640,6 @@
       "name": "高梨 裕稔",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2077,7 +1649,6 @@
       "name": "齋藤 大翔",
       "team": "埼玉西武ライオンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "遊"
       ]
@@ -2087,7 +1658,6 @@
       "name": "郡司 裕也",
       "team": "北海道日本ハムファイターズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -2101,7 +1671,6 @@
       "name": "櫻井 頼之介",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2111,7 +1680,6 @@
       "name": "笹原 操希",
       "team": "読売ジャイアンツ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -2123,7 +1691,6 @@
       "name": "荘司 康誠",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2133,17 +1700,6 @@
       "name": "山本 祐大",
       "team": "福岡ソフトバンクホークス",
       "kind": "捕手",
-      "development": false,
-      "positions": [
-        "捕"
-      ]
-    },
-    {
-      "id": "23125150",
-      "name": "安竹 俊喜",
-      "team": "広島東洋カープ",
-      "kind": "捕手",
-      "development": true,
       "positions": [
         "捕"
       ]
@@ -2153,7 +1709,6 @@
       "name": "横山 陸人",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2163,7 +1718,6 @@
       "name": "山崎 太陽",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2173,7 +1727,6 @@
       "name": "豆田 泰志",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2183,7 +1736,6 @@
       "name": "モンテル",
       "team": "東京ヤクルトスワローズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "中",
@@ -2196,15 +1748,6 @@
       "name": "松本 凌人",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
-      "positions": []
-    },
-    {
-      "id": "23325150",
-      "name": "ラマル",
-      "team": "埼玉西武ライオンズ",
-      "kind": "外野手",
-      "development": true,
       "positions": []
     },
     {
@@ -2212,7 +1755,6 @@
       "name": "カナリオ",
       "team": "埼玉西武ライオンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "右"
       ]
@@ -2222,7 +1764,6 @@
       "name": "八木 彬",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2232,7 +1773,6 @@
       "name": "百﨑 蒼生",
       "team": "阪神タイガース",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -2241,19 +1781,10 @@
       ]
     },
     {
-      "id": "23525150",
-      "name": "蕭 齊",
-      "team": "東北楽天ゴールデンイーグルス",
-      "kind": "投手",
-      "development": true,
-      "positions": []
-    },
-    {
       "id": "23525152",
       "name": "徐 若熙",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2263,19 +1794,8 @@
       "name": "オスナ",
       "team": "東京ヤクルトスワローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一"
-      ]
-    },
-    {
-      "id": "23725152",
-      "name": "モレノ",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "遊"
       ]
     },
     {
@@ -2283,7 +1803,6 @@
       "name": "マルティネス",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2293,7 +1812,6 @@
       "name": "平良 海馬",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2303,20 +1821,8 @@
       "name": "佐藤 爽",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
-      ]
-    },
-    {
-      "id": "31035152",
-      "name": "島原 大河",
-      "team": "東北楽天ゴールデンイーグルス",
-      "kind": "捕手",
-      "development": true,
-      "positions": [
-        "一",
-        "捕"
       ]
     },
     {
@@ -2324,7 +1830,6 @@
       "name": "高野 脩汰",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2334,7 +1839,6 @@
       "name": "會澤 翼",
       "team": "広島東洋カープ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -2344,7 +1848,6 @@
       "name": "淺間 大基",
       "team": "北海道日本ハムファイターズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "中",
@@ -2357,7 +1860,6 @@
       "name": "秋山 翔吾",
       "team": "広島東洋カープ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -2369,25 +1871,15 @@
       "name": "アドゥワ 誠",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
-    },
-    {
-      "id": "31135150",
-      "name": "相原 雄太",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "投手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "31135152",
       "name": "赤木 晴哉",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2397,7 +1889,6 @@
       "name": "青野 拓海",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三"
@@ -2408,7 +1899,6 @@
       "name": "田中 貴也",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -2418,7 +1908,6 @@
       "name": "中﨑 翔太",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2428,7 +1917,6 @@
       "name": "田中 正義",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -2436,7 +1924,6 @@
       "name": "嶋村 麟士朗",
       "team": "阪神タイガース",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "一",
         "右",
@@ -2449,7 +1936,6 @@
       "name": "瀧中 瞭太",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2459,7 +1945,6 @@
       "name": "髙橋 隆慶",
       "team": "福岡ソフトバンクホークス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三"
@@ -2470,7 +1955,6 @@
       "name": "滝田 一希",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -2478,7 +1962,6 @@
       "name": "岩嵜 翔",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2488,7 +1971,6 @@
       "name": "今宮 健太",
       "team": "福岡ソフトバンクホークス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -2500,15 +1982,6 @@
       "name": "岩崎 優",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
-      "positions": []
-    },
-    {
-      "id": "31335150",
-      "name": "乾 健斗",
-      "team": "オリックス・バファローズ",
-      "kind": "投手",
-      "development": true,
       "positions": []
     },
     {
@@ -2516,7 +1989,6 @@
       "name": "井上 広大",
       "team": "千葉ロッテマリーンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "中",
@@ -2529,7 +2001,6 @@
       "name": "伊藤 樹",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2539,7 +2010,6 @@
       "name": "入山 海斗",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -2547,7 +2017,6 @@
       "name": "野村 佑希",
       "team": "北海道日本ハムファイターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -2558,34 +2027,10 @@
       ]
     },
     {
-      "id": "31435150",
-      "name": "田島 光祐",
-      "team": "オリックス・バファローズ",
-      "kind": "捕手",
-      "development": true,
-      "positions": [
-        "三",
-        "捕"
-      ]
-    },
-    {
-      "id": "31435152",
-      "name": "中西 創大",
-      "team": "オリックス・バファローズ",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "三",
-        "二",
-        "遊"
-      ]
-    },
-    {
       "id": "31435157",
       "name": "奈良間 大己",
       "team": "北海道日本ハムファイターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -2597,7 +2042,6 @@
       "name": "常廣 羽也斗",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2607,7 +2051,6 @@
       "name": "小幡 竜平",
       "team": "阪神タイガース",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -2615,31 +2058,10 @@
       ]
     },
     {
-      "id": "31535150",
-      "name": "オケム",
-      "team": "埼玉西武ライオンズ",
-      "kind": "外野手",
-      "development": true,
-      "positions": []
-    },
-    {
-      "id": "31535152",
-      "name": "大坪 梓恩",
-      "team": "東北楽天ゴールデンイーグルス",
-      "kind": "外野手",
-      "development": true,
-      "positions": [
-        "一",
-        "右",
-        "左"
-      ]
-    },
-    {
       "id": "31635110",
       "name": "涌井 秀章",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2649,7 +2071,6 @@
       "name": "藤原 恭大",
       "team": "千葉ロッテマリーンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右"
@@ -2660,7 +2081,6 @@
       "name": "中込 陽翔",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -2668,7 +2088,6 @@
       "name": "早瀬 朔",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2678,7 +2097,6 @@
       "name": "中森 俊介",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -2686,7 +2104,6 @@
       "name": "西舘 勇陽",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2696,7 +2113,6 @@
       "name": "木下 拓哉",
       "team": "中日ドラゴンズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -2706,7 +2122,6 @@
       "name": "九鬼 隆平",
       "team": "横浜DeNAベイスターズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "一",
         "右",
@@ -2719,7 +2134,6 @@
       "name": "木浪 聖也",
       "team": "阪神タイガース",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -2732,7 +2146,6 @@
       "name": "奥川 恭伸",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2742,7 +2155,6 @@
       "name": "川田 悠慎",
       "team": "埼玉西武ライオンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "二",
@@ -2755,7 +2167,6 @@
       "name": "菊地 大稀",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2765,7 +2176,6 @@
       "name": "柳田 悠岐",
       "team": "福岡ソフトバンクホークス",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "左"
       ]
@@ -2775,7 +2185,6 @@
       "name": "細川 成也",
       "team": "中日ドラゴンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "右",
         "左"
@@ -2786,7 +2195,6 @@
       "name": "水谷 瞬",
       "team": "北海道日本ハムファイターズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -2794,22 +2202,10 @@
       ]
     },
     {
-      "id": "31835150",
-      "name": "広瀬 結煌",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "二",
-        "遊"
-      ]
-    },
-    {
       "id": "31835152",
       "name": "堀越 啓太",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -2817,7 +2213,6 @@
       "name": "早川 隆久",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2827,7 +2222,6 @@
       "name": "福元 悠真",
       "team": "中日ドラゴンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "中",
@@ -2840,7 +2234,6 @@
       "name": "船迫 大雅",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -2848,7 +2241,6 @@
       "name": "島内 颯太郎",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2858,7 +2250,6 @@
       "name": "関根 大気",
       "team": "横浜DeNAベイスターズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -2870,17 +2261,6 @@
       "name": "今朝丸 裕喜",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
-      "positions": [
-        "投"
-      ]
-    },
-    {
-      "id": "31935152",
-      "name": "斎藤 佳紳",
-      "team": "埼玉西武ライオンズ",
-      "kind": "投手",
-      "development": true,
       "positions": [
         "投"
       ]
@@ -2890,7 +2270,6 @@
       "name": "エンカーナシオン",
       "team": "横浜DeNAベイスターズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "右",
@@ -2902,7 +2281,6 @@
       "name": "三森 大貴",
       "team": "横浜DeNAベイスターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -2916,7 +2294,6 @@
       "name": "麦谷 祐介",
       "team": "オリックス・バファローズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -2928,7 +2305,6 @@
       "name": "森 敬斗",
       "team": "横浜DeNAベイスターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -2940,7 +2316,6 @@
       "name": "皆川 岳飛",
       "team": "読売ジャイアンツ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -2952,7 +2327,6 @@
       "name": "又木 鉄平",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -2962,7 +2336,6 @@
       "name": "山﨑 颯一郎",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -2970,7 +2343,6 @@
       "name": "和田 康士朗",
       "team": "千葉ロッテマリーンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -2982,7 +2354,6 @@
       "name": "山中 稜真",
       "team": "オリックス・バファローズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "一",
         "中",
@@ -2991,19 +2362,10 @@
       ]
     },
     {
-      "id": "33335152",
-      "name": "渡邉 一生",
-      "team": "オリックス・バファローズ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
-    },
-    {
       "id": "33335153",
       "name": "元山 飛優",
       "team": "阪神タイガース",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -3016,25 +2378,15 @@
       "name": "椋木 蓮",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
-    },
-    {
-      "id": "33535152",
-      "name": "ゴンザレス",
-      "team": "埼玉西武ライオンズ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "33535153",
       "name": "山本 大斗",
       "team": "千葉ロッテマリーンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -3046,7 +2398,6 @@
       "name": "吉野 光樹",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3056,7 +2407,6 @@
       "name": "度会 隆輝",
       "team": "横浜DeNAベイスターズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "三",
         "中",
@@ -3065,19 +2415,10 @@
       ]
     },
     {
-      "id": "33735152",
-      "name": "フレッド",
-      "team": "埼玉西武ライオンズ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
-    },
-    {
       "id": "33735155",
       "name": "アルメンタ",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3087,7 +2428,6 @@
       "name": "林 安可",
       "team": "埼玉西武ライオンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "右",
         "左"
@@ -3098,7 +2438,6 @@
       "name": "田嶋 大樹",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3108,7 +2447,6 @@
       "name": "戸郷 翔征",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3118,21 +2456,8 @@
       "name": "篠木 健太郎",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
-      ]
-    },
-    {
-      "id": "41045152",
-      "name": "鈴木 貴大",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "外野手",
-      "development": true,
-      "positions": [
-        "中",
-        "右",
-        "左"
       ]
     },
     {
@@ -3140,7 +2465,6 @@
       "name": "佐藤 輝明",
       "team": "阪神タイガース",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "右",
@@ -3152,7 +2476,6 @@
       "name": "髙 太一",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3162,7 +2485,6 @@
       "name": "伊藤 裕季也",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -3176,7 +2498,6 @@
       "name": "伊勢 大夢",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -3184,7 +2505,6 @@
       "name": "石井 巧",
       "team": "東京ヤクルトスワローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -3196,7 +2516,6 @@
       "name": "石井 大智",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -3204,7 +2523,6 @@
       "name": "池田 陵真",
       "team": "オリックス・バファローズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -3217,7 +2535,6 @@
       "name": "井坪 陽生",
       "team": "阪神タイガース",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -3229,7 +2546,6 @@
       "name": "石原 勇輝",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3239,7 +2555,6 @@
       "name": "外崎 修汰",
       "team": "埼玉西武ライオンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -3252,7 +2567,6 @@
       "name": "戸柱 恭孝",
       "team": "横浜DeNAベイスターズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -3262,7 +2576,6 @@
       "name": "生田目 翼",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -3270,7 +2583,6 @@
       "name": "高橋 幸佑",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3280,7 +2592,6 @@
       "name": "玉村 昇悟",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3290,7 +2601,6 @@
       "name": "常谷 拓輝",
       "team": "北海道日本ハムファイターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -3302,7 +2612,6 @@
       "name": "髙寺 望夢",
       "team": "阪神タイガース",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "中",
@@ -3317,7 +2626,6 @@
       "name": "仲地 礼亜",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3327,7 +2635,6 @@
       "name": "上原 健太",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -3335,30 +2642,8 @@
       "name": "大竹 耕太郎",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
-      ]
-    },
-    {
-      "id": "41345150",
-      "name": "上原 堆我",
-      "team": "オリックス・バファローズ",
-      "kind": "投手",
-      "development": true,
-      "positions": [
-        "投"
-      ]
-    },
-    {
-      "id": "41345152",
-      "name": "江崎 歩",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "二",
-        "遊"
       ]
     },
     {
@@ -3366,7 +2651,6 @@
       "name": "大内 誠弥",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3376,7 +2660,6 @@
       "name": "宮西 尚生",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -3384,7 +2667,6 @@
       "name": "西口 直人",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -3392,15 +2674,6 @@
       "name": "馬場 皐輔",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
-      "positions": []
-    },
-    {
-      "id": "41445150",
-      "name": "津嘉山 憲志郎",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "投手",
-      "development": true,
       "positions": []
     },
     {
@@ -3408,7 +2681,6 @@
       "name": "能戸 輝夢",
       "team": "中日ドラゴンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -3420,7 +2692,6 @@
       "name": "中野 拓夢",
       "team": "阪神タイガース",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "二"
       ]
@@ -3430,7 +2701,6 @@
       "name": "仲田 侑仁",
       "team": "広島東洋カープ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三"
@@ -3441,7 +2711,6 @@
       "name": "加藤 匠馬",
       "team": "中日ドラゴンズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -3451,7 +2720,6 @@
       "name": "加藤 貴之",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3461,7 +2729,6 @@
       "name": "清宮 幸太郎",
       "team": "北海道日本ハムファイターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -3474,7 +2741,6 @@
       "name": "勝又 温史",
       "team": "横浜DeNAベイスターズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -3482,21 +2748,10 @@
       ]
     },
     {
-      "id": "41545150",
-      "name": "金渕 光希",
-      "team": "横浜DeNAベイスターズ",
-      "kind": "投手",
-      "development": true,
-      "positions": [
-        "投"
-      ]
-    },
-    {
       "id": "41545151",
       "name": "大西 広樹",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -3504,7 +2759,6 @@
       "name": "小田 康一郎",
       "team": "横浜DeNAベイスターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -3516,7 +2770,6 @@
       "name": "大道 温貴",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -3524,7 +2777,6 @@
       "name": "木村 光",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -3532,7 +2784,6 @@
       "name": "藤岡 裕大",
       "team": "千葉ロッテマリーンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -3545,7 +2796,6 @@
       "name": "若月 健矢",
       "team": "オリックス・バファローズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "一",
         "捕"
@@ -3556,7 +2806,6 @@
       "name": "廣畑 敦也",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3566,7 +2815,6 @@
       "name": "平山 功太",
       "team": "読売ジャイアンツ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -3578,7 +2826,6 @@
       "name": "才木 浩人",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3588,7 +2835,6 @@
       "name": "近藤 健介",
       "team": "福岡ソフトバンクホークス",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "右",
         "左"
@@ -3599,7 +2845,6 @@
       "name": "坂本 光士郎",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -3607,7 +2852,6 @@
       "name": "木下 里都",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3617,7 +2861,6 @@
       "name": "小島 大河",
       "team": "埼玉西武ライオンズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -3627,7 +2870,6 @@
       "name": "黒原 拓未",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3637,7 +2879,6 @@
       "name": "齋藤 響介",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3647,7 +2888,6 @@
       "name": "古田島 成龍",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3657,7 +2897,6 @@
       "name": "山﨑 康晃",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -3665,7 +2904,6 @@
       "name": "村林 一輝",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -3677,7 +2915,6 @@
       "name": "松川 玲央",
       "team": "東京ヤクルトスワローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "遊"
       ]
@@ -3687,7 +2924,6 @@
       "name": "松本 晴",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3697,7 +2933,6 @@
       "name": "筒香 嘉智",
       "team": "横浜DeNAベイスターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -3709,7 +2944,6 @@
       "name": "柴田 竜拓",
       "team": "横浜DeNAベイスターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -3721,7 +2955,6 @@
       "name": "田村 龍弘",
       "team": "千葉ロッテマリーンズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -3731,7 +2964,6 @@
       "name": "坂井 遼",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -3739,7 +2971,6 @@
       "name": "佐藤 龍月",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3749,15 +2980,6 @@
       "name": "佐藤 隼輔",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
-      "positions": []
-    },
-    {
-      "id": "43045152",
-      "name": "フロリモン",
-      "team": "東北楽天ゴールデンイーグルス",
-      "kind": "投手",
-      "development": true,
       "positions": []
     },
     {
@@ -3765,7 +2987,6 @@
       "name": "矢野 泰二郎",
       "team": "東京ヤクルトスワローズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -3775,7 +2996,6 @@
       "name": "山城 京平",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3785,7 +3005,6 @@
       "name": "丸山 翔大",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -3793,7 +3012,6 @@
       "name": "森下 翔太",
       "team": "阪神タイガース",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -3801,19 +3019,10 @@
       ]
     },
     {
-      "id": "43345152",
-      "name": "カルロス",
-      "team": "埼玉西武ライオンズ",
-      "kind": "外野手",
-      "development": true,
-      "positions": []
-    },
-    {
       "id": "43345153",
       "name": "山下 舜平大",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3823,7 +3032,6 @@
       "name": "YG安田",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "一",
         "捕"
@@ -3834,7 +3042,6 @@
       "name": "山田 陽翔",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -3842,7 +3049,6 @@
       "name": "森田 駿哉",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3852,7 +3058,6 @@
       "name": "陳 睦衡",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3862,7 +3067,6 @@
       "name": "ターノック",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3872,7 +3076,6 @@
       "name": "吉野 創士",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -3884,7 +3087,6 @@
       "name": "エスピノーザ",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3894,7 +3096,6 @@
       "name": "ジャクソン",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3904,15 +3105,6 @@
       "name": "マチャド",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
-      "positions": []
-    },
-    {
-      "id": "47545152",
-      "name": "李 健熙",
-      "team": "読売ジャイアンツ",
-      "kind": "捕手",
-      "development": true,
       "positions": []
     },
     {
@@ -3920,7 +3112,6 @@
       "name": "高橋 奎二",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3930,7 +3121,6 @@
       "name": "島本 浩也",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -3938,7 +3128,6 @@
       "name": "則本 昂大",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -3948,7 +3137,6 @@
       "name": "田宮 裕涼",
       "team": "北海道日本ハムファイターズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "中",
         "左",
@@ -3960,7 +3148,6 @@
       "name": "佐藤 太陽",
       "team": "埼玉西武ライオンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -3973,20 +3160,8 @@
       "name": "佐藤 一磨",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
-      ]
-    },
-    {
-      "id": "51055152",
-      "name": "清水 詩太",
-      "team": "横浜DeNAベイスターズ",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "三",
-        "二"
       ]
     },
     {
@@ -3994,7 +3169,6 @@
       "name": "榮枝 裕貴",
       "team": "阪神タイガース",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -4007,7 +3181,6 @@
       "name": "末包 昇大",
       "team": "広島東洋カープ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "右",
         "左"
@@ -4018,7 +3191,6 @@
       "name": "杉田 健",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4028,7 +3200,6 @@
       "name": "浅村 栄斗",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一"
       ]
@@ -4038,7 +3209,6 @@
       "name": "有原 航平",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4048,7 +3218,6 @@
       "name": "東 克樹",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4058,7 +3227,6 @@
       "name": "浅利 太門",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4068,7 +3236,6 @@
       "name": "秋山 俊",
       "team": "埼玉西武ライオンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -4080,7 +3247,6 @@
       "name": "赤羽 由紘",
       "team": "東京ヤクルトスワローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -4096,7 +3262,6 @@
       "name": "赤星 優志",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4106,7 +3271,6 @@
       "name": "中村 悠平",
       "team": "東京ヤクルトスワローズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -4116,7 +3280,6 @@
       "name": "中川 圭太",
       "team": "オリックス・バファローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -4128,7 +3291,6 @@
       "name": "清水 大暉",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4138,7 +3300,6 @@
       "name": "髙谷 舟",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4148,7 +3309,6 @@
       "name": "滝澤 夏央",
       "team": "埼玉西武ライオンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -4160,7 +3320,6 @@
       "name": "富田 蓮",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4170,7 +3329,6 @@
       "name": "武内 夏暉",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4180,7 +3338,6 @@
       "name": "梅野 雄吾",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4190,7 +3347,6 @@
       "name": "上沢 直之",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4200,15 +3356,6 @@
       "name": "岩貞 祐太",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
-      "positions": []
-    },
-    {
-      "id": "51355150",
-      "name": "井上 剣也",
-      "team": "中日ドラゴンズ",
-      "kind": "投手",
-      "development": true,
       "positions": []
     },
     {
@@ -4216,7 +3363,6 @@
       "name": "井上 温大",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4226,7 +3372,6 @@
       "name": "稲川 竜汰",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -4234,7 +3379,6 @@
       "name": "伊藤 大海",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4244,7 +3388,6 @@
       "name": "岩田 幸宏",
       "team": "東京ヤクルトスワローズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -4256,7 +3399,6 @@
       "name": "内田 湘大",
       "team": "広島東洋カープ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -4269,7 +3411,6 @@
       "name": "西川 愛也",
       "team": "埼玉西武ライオンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中"
       ]
@@ -4279,7 +3420,6 @@
       "name": "宮﨑 敏郎",
       "team": "横浜DeNAベイスターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三"
       ]
@@ -4289,7 +3429,6 @@
       "name": "龍山 暖",
       "team": "埼玉西武ライオンズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -4299,7 +3438,6 @@
       "name": "長岡 秀樹",
       "team": "東京ヤクルトスワローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -4311,7 +3449,6 @@
       "name": "中西 聖輝",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4321,7 +3458,6 @@
       "name": "土田 龍空",
       "team": "中日ドラゴンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "中",
@@ -4336,7 +3472,6 @@
       "name": "寺地 隆成",
       "team": "千葉ロッテマリーンズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -4348,7 +3483,6 @@
       "name": "小野 郁",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -4356,27 +3490,13 @@
       "name": "甲斐野 央",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
-    },
-    {
-      "id": "51555150",
-      "name": "大友 宗",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "捕手",
-      "development": true,
-      "positions": [
-        "右",
-        "左",
-        "捕"
-      ]
     },
     {
       "id": "51555151",
       "name": "蝦名 達夫",
       "team": "横浜DeNAベイスターズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -4384,21 +3504,10 @@
       ]
     },
     {
-      "id": "51555152",
-      "name": "大橋 令和",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "二"
-      ]
-    },
-    {
       "id": "51555153",
       "name": "内 星龍",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4408,7 +3517,6 @@
       "name": "梶原 昂希",
       "team": "横浜DeNAベイスターズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -4420,7 +3528,6 @@
       "name": "金村 尚真",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4430,7 +3537,6 @@
       "name": "前田 健太",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4440,25 +3546,13 @@
       "name": "藤井 皓哉",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": []
-    },
-    {
-      "id": "51655150",
-      "name": "長島 幸佑",
-      "team": "千葉ロッテマリーンズ",
-      "kind": "投手",
-      "development": true,
-      "positions": [
-        "投"
-      ]
     },
     {
       "id": "51655152",
       "name": "半田 南十",
       "team": "北海道日本ハムファイターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "遊"
       ]
@@ -4468,7 +3562,6 @@
       "name": "中山 礼都",
       "team": "読売ジャイアンツ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -4483,7 +3576,6 @@
       "name": "羽田 慎之介",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4493,7 +3585,6 @@
       "name": "黒木 優太",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -4501,7 +3592,6 @@
       "name": "桑原 将志",
       "team": "埼玉西武ライオンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "左"
@@ -4512,37 +3602,10 @@
       "name": "宜保 翔",
       "team": "オリックス・バファローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
         "左",
-        "遊"
-      ]
-    },
-    {
-      "id": "51755150",
-      "name": "川﨑 俊哲",
-      "team": "阪神タイガース",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "一",
-        "三",
-        "二",
-        "右",
-        "左",
-        "遊"
-      ]
-    },
-    {
-      "id": "51755152",
-      "name": "岸本 大希",
-      "team": "広島東洋カープ",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "二",
         "遊"
       ]
     },
@@ -4551,7 +3614,6 @@
       "name": "北山 亘基",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4561,7 +3623,6 @@
       "name": "児玉 亮涼",
       "team": "埼玉西武ライオンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -4573,7 +3634,6 @@
       "name": "増田 大輝",
       "team": "読売ジャイアンツ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -4589,7 +3649,6 @@
       "name": "堀 瑞輝",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -4597,7 +3656,6 @@
       "name": "松本 直樹",
       "team": "東京ヤクルトスワローズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "一",
         "捕"
@@ -4608,29 +3666,8 @@
       "name": "宮城 滝太",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
-      ]
-    },
-    {
-      "id": "51855150",
-      "name": "吹田 志道",
-      "team": "読売ジャイアンツ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
-    },
-    {
-      "id": "51855152",
-      "name": "幌村 黛汰",
-      "team": "東北楽天ゴールデンイーグルス",
-      "kind": "外野手",
-      "development": true,
-      "positions": [
-        "中",
-        "右",
-        "左"
       ]
     },
     {
@@ -4638,7 +3675,6 @@
       "name": "坂本 勇人",
       "team": "読売ジャイアンツ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三"
       ]
@@ -4648,7 +3684,6 @@
       "name": "清水 昇",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -4656,7 +3691,6 @@
       "name": "岸 潤一郎",
       "team": "埼玉西武ライオンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -4670,7 +3704,6 @@
       "name": "齊藤 汰直",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4680,7 +3713,6 @@
       "name": "来田 涼斗",
       "team": "オリックス・バファローズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -4692,7 +3724,6 @@
       "name": "小森 航大郎",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "中",
@@ -4706,7 +3737,6 @@
       "name": "澤井 廉",
       "team": "東京ヤクルトスワローズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "中",
@@ -4719,7 +3749,6 @@
       "name": "佐々木 俊輔",
       "team": "読売ジャイアンツ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -4731,7 +3760,6 @@
       "name": "セベリーノ",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -4739,7 +3767,6 @@
       "name": "渡邉 勇太朗",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4749,7 +3776,6 @@
       "name": "宗山 塁",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "遊"
       ]
@@ -4759,7 +3785,6 @@
       "name": "森下 暢仁",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4769,7 +3794,6 @@
       "name": "宮下 朝陽",
       "team": "横浜DeNAベイスターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -4782,7 +3806,6 @@
       "name": "松川 虎生",
       "team": "千葉ロッテマリーンズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -4792,7 +3815,6 @@
       "name": "宮内 春輝",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -4800,7 +3822,6 @@
       "name": "陽 柏翔",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -4812,7 +3833,6 @@
       "name": "森 博人",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -4820,7 +3840,6 @@
       "name": "門別 啓人",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4830,7 +3849,6 @@
       "name": "ウィンゲンター",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -4838,7 +3856,6 @@
       "name": "若林 楽人",
       "team": "埼玉西武ライオンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -4850,7 +3867,6 @@
       "name": "吉村 貢司郎",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4860,7 +3876,6 @@
       "name": "ネビン",
       "team": "埼玉西武ライオンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一"
       ]
@@ -4870,7 +3885,6 @@
       "name": "サンタナ",
       "team": "東京ヤクルトスワローズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "左"
       ]
@@ -4880,7 +3894,6 @@
       "name": "モンテロ",
       "team": "広島東洋カープ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一"
       ]
@@ -4890,7 +3903,6 @@
       "name": "早川 太貴",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4900,7 +3912,6 @@
       "name": "田中 瑛斗",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -4908,7 +3919,6 @@
       "name": "伏見 寅威",
       "team": "阪神タイガース",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -4918,7 +3928,6 @@
       "name": "富山 凌雅",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -4926,7 +3935,6 @@
       "name": "篠原 響",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4936,7 +3944,6 @@
       "name": "鈴木 健矢",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4946,7 +3953,6 @@
       "name": "鈴木 蓮吾",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4956,7 +3962,6 @@
       "name": "泰 勝利",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -4964,7 +3969,6 @@
       "name": "髙島 泰都",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4974,7 +3978,6 @@
       "name": "阿部 寿樹",
       "team": "中日ドラゴンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -4986,7 +3989,6 @@
       "name": "石川 柊太",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -4996,7 +3998,6 @@
       "name": "石塚 裕惺",
       "team": "読売ジャイアンツ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "遊"
@@ -5007,7 +4008,6 @@
       "name": "石垣 元気",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5017,7 +4017,6 @@
       "name": "石川 達也",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5027,7 +4026,6 @@
       "name": "伊藤 茉央",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -5035,37 +4033,17 @@
       "name": "泉口 友汰",
       "team": "読売ジャイアンツ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "遊"
       ]
-    },
-    {
-      "id": "61265150",
-      "name": "竹下 海斗",
-      "team": "広島東洋カープ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "61265151",
       "name": "柘植 世那",
       "team": "埼玉西武ライオンズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
-      ]
-    },
-    {
-      "id": "61265152",
-      "name": "冨重 英二郎",
-      "team": "読売ジャイアンツ",
-      "kind": "投手",
-      "development": true,
-      "positions": [
-        "投"
       ]
     },
     {
@@ -5073,7 +4051,6 @@
       "name": "髙橋 宏斗",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5083,7 +4060,6 @@
       "name": "尾形 崇斗",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5093,7 +4069,6 @@
       "name": "大瀬良 大地",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5103,7 +4078,6 @@
       "name": "宇野 真仁朗",
       "team": "福岡ソフトバンクホークス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "二",
         "遊"
@@ -5114,7 +4088,6 @@
       "name": "大川 慈英",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5124,7 +4097,6 @@
       "name": "入江 大生",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5134,7 +4106,6 @@
       "name": "牧原 大成",
       "team": "福岡ソフトバンクホークス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "中",
         "二",
@@ -5147,7 +4118,6 @@
       "name": "寺西 成騎",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5157,7 +4127,6 @@
       "name": "浜屋 将太",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5167,7 +4136,6 @@
       "name": "花田 旭",
       "team": "中日ドラゴンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -5179,7 +4147,6 @@
       "name": "仲三 優太",
       "team": "埼玉西武ライオンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "右",
         "左"
@@ -5190,7 +4157,6 @@
       "name": "西垣 雅矢",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -5198,7 +4164,6 @@
       "name": "菊池 涼介",
       "team": "広島東洋カープ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "二"
       ]
@@ -5208,7 +4173,6 @@
       "name": "金丸 夢斗",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5218,7 +4182,6 @@
       "name": "片山 皓心",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5228,7 +4191,6 @@
       "name": "松本 裕樹",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -5236,7 +4198,6 @@
       "name": "藤平 尚真",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -5244,7 +4205,6 @@
       "name": "東山 玲士",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -5252,7 +4212,6 @@
       "name": "藤森 海斗",
       "team": "北海道日本ハムファイターズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -5262,7 +4221,6 @@
       "name": "深沢 鳳介",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5272,7 +4230,6 @@
       "name": "蛭間 拓哉",
       "team": "埼玉西武ライオンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -5284,7 +4241,6 @@
       "name": "廣瀨 隆太",
       "team": "福岡ソフトバンクホークス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -5296,27 +4252,13 @@
       "name": "杉浦 稔大",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
-    },
-    {
-      "id": "61765150",
-      "name": "漁府 輝羽",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "外野手",
-      "development": true,
-      "positions": [
-        "中",
-        "右",
-        "左"
-      ]
     },
     {
       "id": "61765152",
       "name": "小濱 佑斗",
       "team": "読売ジャイアンツ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -5329,7 +4271,6 @@
       "name": "河村 説人",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5339,7 +4280,6 @@
       "name": "畔柳 亨丞",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5349,7 +4289,6 @@
       "name": "斉藤 優汰",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5359,29 +4298,13 @@
       "name": "権田 琉成",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
-    },
-    {
-      "id": "61865150",
-      "name": "松本 龍之介",
-      "team": "東京ヤクルトスワローズ",
-      "kind": "捕手",
-      "development": true,
-      "positions": [
-        "中",
-        "二",
-        "右",
-        "左",
-        "捕"
-      ]
     },
     {
       "id": "61865152",
       "name": "松下 歩叶",
       "team": "東京ヤクルトスワローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二"
@@ -5392,7 +4315,6 @@
       "name": "細川 凌平",
       "team": "北海道日本ハムファイターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -5408,7 +4330,6 @@
       "name": "松山 晋也",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -5416,7 +4337,6 @@
       "name": "細野 晴希",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5426,7 +4346,6 @@
       "name": "清水 優心",
       "team": "北海道日本ハムファイターズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "一",
         "捕"
@@ -5437,7 +4356,6 @@
       "name": "堂林 翔太",
       "team": "広島東洋カープ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "左"
@@ -5448,7 +4366,6 @@
       "name": "杉本 裕太郎",
       "team": "オリックス・バファローズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "右"
       ]
@@ -5458,7 +4375,6 @@
       "name": "博志",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5468,7 +4384,6 @@
       "name": "坂口 翔颯",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5478,7 +4393,6 @@
       "name": "小深田 大翔",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "二",
         "左"
@@ -5489,7 +4403,6 @@
       "name": "繁永 晟",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二"
@@ -5500,7 +4413,6 @@
       "name": "小林 樹斗",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5510,7 +4422,6 @@
       "name": "杉澤 龍",
       "team": "オリックス・バファローズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "二",
@@ -5523,25 +4434,15 @@
       "name": "下村 海翔",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
-    },
-    {
-      "id": "63065152",
-      "name": "アポンテ",
-      "team": "埼玉西武ライオンズ",
-      "kind": "内野手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "63165134",
       "name": "柳 裕也",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5551,7 +4452,6 @@
       "name": "與座 海人",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5561,7 +4461,6 @@
       "name": "山縣 秀",
       "team": "北海道日本ハムファイターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -5573,7 +4472,6 @@
       "name": "大聖",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -5581,7 +4479,6 @@
       "name": "水野 達稀",
       "team": "北海道日本ハムファイターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "二",
         "遊"
@@ -5592,7 +4489,6 @@
       "name": "宮國 凌空",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5602,7 +4498,6 @@
       "name": "若松 尚輝",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -5610,7 +4505,6 @@
       "name": "山野 太一",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5620,7 +4514,6 @@
       "name": "柳川 大晟",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -5628,7 +4521,6 @@
       "name": "張 峻ウェイ",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5638,7 +4530,6 @@
       "name": "ダルベック",
       "team": "読売ジャイアンツ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三"
@@ -5649,7 +4540,6 @@
       "name": "渡部 遼人",
       "team": "オリックス・バファローズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -5661,25 +4551,15 @@
       "name": "モイネロ",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
-    },
-    {
-      "id": "63965152",
-      "name": "アリア",
-      "team": "広島東洋カープ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "71075130",
       "name": "髙橋 光成",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5689,7 +4569,6 @@
       "name": "近本 光司",
       "team": "阪神タイガース",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中"
       ]
@@ -5699,7 +4578,6 @@
       "name": "佐藤 柳之介",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5709,7 +4587,6 @@
       "name": "佐藤 都志也",
       "team": "千葉ロッテマリーンズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "一",
         "捕"
@@ -5720,7 +4597,6 @@
       "name": "神宮 僚介",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -5728,7 +4604,6 @@
       "name": "菅井 信也",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5738,7 +4613,6 @@
       "name": "辰見 鴻之介",
       "team": "広島東洋カープ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -5753,22 +4627,9 @@
       "name": "荒巻 悠",
       "team": "読売ジャイアンツ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三"
-      ]
-    },
-    {
-      "id": "71175152",
-      "name": "新井 唯斗",
-      "team": "埼玉西武ライオンズ",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "中",
-        "二",
-        "遊"
       ]
     },
     {
@@ -5776,7 +4637,6 @@
       "name": "西 勇輝",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5786,7 +4646,6 @@
       "name": "茶谷 健太",
       "team": "千葉ロッテマリーンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -5799,20 +4658,8 @@
       "name": "種市 篤暉",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
-      ]
-    },
-    {
-      "id": "71275150",
-      "name": "清水 武蔵",
-      "team": "オリックス・バファローズ",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "三",
-        "二"
       ]
     },
     {
@@ -5820,7 +4667,6 @@
       "name": "武岡 龍世",
       "team": "東京ヤクルトスワローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -5832,7 +4678,6 @@
       "name": "竹丸 和幸",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5842,7 +4687,6 @@
       "name": "鈴木 昭汰",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -5850,7 +4694,6 @@
       "name": "友杉 篤輝",
       "team": "千葉ロッテマリーンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "二",
         "遊"
@@ -5861,7 +4704,6 @@
       "name": "遠藤 淳志",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5871,7 +4713,6 @@
       "name": "太田 光",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -5881,19 +4722,8 @@
       "name": "伊原 陵人",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
-      ]
-    },
-    {
-      "id": "71375152",
-      "name": "今岡 拓夢",
-      "team": "埼玉西武ライオンズ",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "三"
       ]
     },
     {
@@ -5901,7 +4731,6 @@
       "name": "伊藤 将司",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5911,7 +4740,6 @@
       "name": "鵜飼 航丞",
       "team": "中日ドラゴンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -5923,7 +4751,6 @@
       "name": "上田 希由翔",
       "team": "千葉ロッテマリーンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -5935,7 +4762,6 @@
       "name": "西川 龍馬",
       "team": "オリックス・バファローズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "右",
         "左"
@@ -5946,7 +4772,6 @@
       "name": "嶺井 博希",
       "team": "福岡ソフトバンクホークス",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -5956,7 +4781,6 @@
       "name": "立松 由宇",
       "team": "千葉ロッテマリーンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "右",
@@ -5965,21 +4789,10 @@
       ]
     },
     {
-      "id": "71475152",
-      "name": "中山 優人",
-      "team": "千葉ロッテマリーンズ",
-      "kind": "投手",
-      "development": true,
-      "positions": [
-        "投"
-      ]
-    },
-    {
       "id": "71475159",
       "name": "東松 快征",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5989,7 +4802,6 @@
       "name": "小笠原 慎之介",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -5999,7 +4811,6 @@
       "name": "拓也",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -6007,7 +4818,6 @@
       "name": "神里 和毅",
       "team": "横浜DeNAベイスターズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -6015,27 +4825,10 @@
       ]
     },
     {
-      "id": "71575150",
-      "name": "岡田 皓一朗",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "投手",
-      "development": true,
-      "positions": []
-    },
-    {
-      "id": "71575152",
-      "name": "大矢 琉晟",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "投手",
-      "development": true,
-      "positions": []
-    },
-    {
       "id": "71675134",
       "name": "浜地 真澄",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -6043,27 +4836,13 @@
       "name": "益田 直也",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
-    },
-    {
-      "id": "71675150",
-      "name": "中村 奈一輝",
-      "team": "中日ドラゴンズ",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "三",
-        "二",
-        "遊"
-      ]
     },
     {
       "id": "71675152",
       "name": "平川 蓮",
       "team": "広島東洋カープ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右"
@@ -6074,7 +4853,6 @@
       "name": "源田 壮亮",
       "team": "埼玉西武ライオンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "遊"
       ]
@@ -6084,25 +4862,15 @@
       "name": "九里 亜蓮",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
-    },
-    {
-      "id": "71775150",
-      "name": "河野 伸一朗",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "投手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "71775151",
       "name": "小野寺 暖",
       "team": "阪神タイガース",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "中",
@@ -6115,7 +4883,6 @@
       "name": "九谷 瑠",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -6123,7 +4890,6 @@
       "name": "木村 優人",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -6133,22 +4899,8 @@
       "name": "森脇 亮介",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
-      ]
-    },
-    {
-      "id": "71875150",
-      "name": "福尾 遥真",
-      "team": "埼玉西武ライオンズ",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "一",
-        "三",
-        "中",
-        "二"
       ]
     },
     {
@@ -6156,25 +4908,15 @@
       "name": "宮城 大弥",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
-    },
-    {
-      "id": "71875152",
-      "name": "マシュー",
-      "team": "オリックス・バファローズ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "71875153",
       "name": "藤井 聖",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -6184,7 +4926,6 @@
       "name": "前田 純",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -6194,19 +4935,6 @@
       "name": "塩見 泰隆",
       "team": "東京ヤクルトスワローズ",
       "kind": "外野手",
-      "development": false,
-      "positions": [
-        "中",
-        "右",
-        "左"
-      ]
-    },
-    {
-      "id": "71975150",
-      "name": "小針 大輝",
-      "team": "横浜DeNAベイスターズ",
-      "kind": "外野手",
-      "development": true,
       "positions": [
         "中",
         "右",
@@ -6218,7 +4946,6 @@
       "name": "阪上 翔也",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -6230,7 +4957,6 @@
       "name": "佐藤 啓介",
       "team": "広島東洋カープ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -6244,7 +4970,6 @@
       "name": "レイエス",
       "team": "北海道日本ハムファイターズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一"
       ]
@@ -6254,7 +4979,6 @@
       "name": "山﨑 剛",
       "team": "千葉ロッテマリーンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -6267,7 +4991,6 @@
       "name": "渡邊 佳明",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -6282,7 +5005,6 @@
       "name": "村上 泰斗",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -6292,7 +5014,6 @@
       "name": "柳町 達",
       "team": "福岡ソフトバンクホークス",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -6304,7 +5025,6 @@
       "name": "毛利 海大",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -6314,7 +5034,6 @@
       "name": "宮﨑 颯",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -6322,26 +5041,16 @@
       "name": "吉川 尚輝",
       "team": "読売ジャイアンツ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二"
       ]
     },
     {
-      "id": "73375150",
-      "name": "吉岡 暖",
-      "team": "横浜DeNAベイスターズ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
-    },
-    {
       "id": "73375152",
       "name": "ウレーニャ",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -6351,7 +5060,6 @@
       "name": "森浦 大輔",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -6359,7 +5067,6 @@
       "name": "矢澤 宏太",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -6371,7 +5078,6 @@
       "name": "キャベッジ",
       "team": "読売ジャイアンツ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -6383,7 +5089,6 @@
       "name": "サノー",
       "team": "中日ドラゴンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一"
       ]
@@ -6393,7 +5098,6 @@
       "name": "マッカスカー",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "右",
         "左"
@@ -6404,7 +5108,6 @@
       "name": "マルティネス",
       "team": "北海道日本ハムファイターズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "一",
         "左",
@@ -6416,7 +5119,6 @@
       "name": "ルーカス",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -6426,7 +5128,6 @@
       "name": "下川 隼佑",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -6436,7 +5137,6 @@
       "name": "中村 剛也",
       "team": "埼玉西武ライオンズ",
       "kind": "内野手",
-      "development": false,
       "positions": []
     },
     {
@@ -6444,7 +5144,6 @@
       "name": "柴田 獅子",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "一",
         "投"
@@ -6455,7 +5154,6 @@
       "name": "髙木 快大",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -6463,7 +5161,6 @@
       "name": "大勢",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -6471,7 +5168,6 @@
       "name": "糸原 健斗",
       "team": "阪神タイガース",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三"
@@ -6482,7 +5178,6 @@
       "name": "石川 亮",
       "team": "オリックス・バファローズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -6492,7 +5187,6 @@
       "name": "石見 颯真",
       "team": "福岡ソフトバンクホークス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -6500,22 +5194,10 @@
       ]
     },
     {
-      "id": "81185152",
-      "name": "石川 大峨",
-      "team": "中日ドラゴンズ",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "一",
-        "三"
-      ]
-    },
-    {
       "id": "81185157",
       "name": "茨木 秀俊",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -6525,7 +5207,6 @@
       "name": "伊藤 琉偉",
       "team": "東京ヤクルトスワローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -6537,7 +5218,6 @@
       "name": "中川 皓太",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -6545,7 +5225,6 @@
       "name": "中村 奨成",
       "team": "広島東洋カープ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -6557,34 +5236,13 @@
       "name": "根尾 昂",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
-    },
-    {
-      "id": "81285150",
-      "name": "竹下 徠空",
-      "team": "読売ジャイアンツ",
-      "kind": "内野手",
-      "development": true,
-      "positions": [
-        "一",
-        "三"
-      ]
     },
     {
       "id": "81285151",
       "name": "津森 宥紀",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
-      "positions": []
-    },
-    {
-      "id": "81285152",
-      "name": "長﨑 蓮汰",
-      "team": "福岡ソフトバンクホークス",
-      "kind": "投手",
-      "development": true,
       "positions": []
     },
     {
@@ -6592,7 +5250,6 @@
       "name": "小郷 裕哉",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -6604,7 +5261,6 @@
       "name": "浦田 俊輔",
       "team": "読売ジャイアンツ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -6616,7 +5272,6 @@
       "name": "海野 隆司",
       "team": "福岡ソフトバンクホークス",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -6626,7 +5281,6 @@
       "name": "岩田 将貴",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -6634,27 +5288,6 @@
       "name": "大谷 輝龍",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
-      "positions": []
-    },
-    {
-      "id": "81485150",
-      "name": "寺本 聖一",
-      "team": "オリックス・バファローズ",
-      "kind": "外野手",
-      "development": true,
-      "positions": [
-        "中",
-        "右",
-        "左"
-      ]
-    },
-    {
-      "id": "81485152",
-      "name": "濱岡 蒼太",
-      "team": "埼玉西武ライオンズ",
-      "kind": "投手",
-      "development": true,
       "positions": []
     },
     {
@@ -6662,7 +5295,6 @@
       "name": "野口 智哉",
       "team": "オリックス・バファローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -6675,7 +5307,6 @@
       "name": "成田 晴風",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -6683,7 +5314,6 @@
       "name": "京田 陽太",
       "team": "横浜DeNAベイスターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -6696,7 +5326,6 @@
       "name": "熊谷 敬宥",
       "team": "阪神タイガース",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -6711,7 +5340,6 @@
       "name": "上茶谷 大河",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -6721,7 +5349,6 @@
       "name": "狩生 聖真",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -6731,7 +5358,6 @@
       "name": "岡林 勇希",
       "team": "中日ドラゴンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -6743,7 +5369,6 @@
       "name": "勝田 成",
       "team": "広島東洋カープ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -6755,7 +5380,6 @@
       "name": "久保 修",
       "team": "広島東洋カープ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "二",
@@ -6769,7 +5393,6 @@
       "name": "松本 航",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -6779,7 +5402,6 @@
       "name": "廣池 康志郎",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -6789,7 +5411,6 @@
       "name": "藤原 聡大",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -6799,7 +5420,6 @@
       "name": "長谷川 信哉",
       "team": "埼玉西武ライオンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "中",
@@ -6812,7 +5432,6 @@
       "name": "福島 蓮",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -6822,7 +5441,6 @@
       "name": "福永 裕基",
       "team": "中日ドラゴンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -6834,7 +5452,6 @@
       "name": "阪口 皓亮",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -6842,7 +5459,6 @@
       "name": "工藤 泰成",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -6850,25 +5466,13 @@
       "name": "河野 竜生",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
-    },
-    {
-      "id": "81785152",
-      "name": "小林 結太",
-      "team": "広島東洋カープ",
-      "kind": "捕手",
-      "development": true,
-      "positions": [
-        "捕"
-      ]
     },
     {
       "id": "81785155",
       "name": "古賀 悠斗",
       "team": "埼玉西武ライオンズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -6878,7 +5482,6 @@
       "name": "安田 尚憲",
       "team": "千葉ロッテマリーンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三"
@@ -6889,7 +5492,6 @@
       "name": "横川 凱",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -6899,7 +5501,6 @@
       "name": "宮崎 竜成",
       "team": "千葉ロッテマリーンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -6912,22 +5513,8 @@
       "name": "持丸 泰輝",
       "team": "広島東洋カープ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
-      ]
-    },
-    {
-      "id": "81885152",
-      "name": "三方 陽登",
-      "team": "オリックス・バファローズ",
-      "kind": "外野手",
-      "development": true,
-      "positions": [
-        "一",
-        "中",
-        "右",
-        "左"
       ]
     },
     {
@@ -6935,7 +5522,6 @@
       "name": "正木 智也",
       "team": "福岡ソフトバンクホークス",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "中",
@@ -6948,7 +5534,6 @@
       "name": "堀 柊那",
       "team": "オリックス・バファローズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -6958,7 +5543,6 @@
       "name": "鈴木 大地",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -6966,21 +5550,10 @@
       ]
     },
     {
-      "id": "81985150",
-      "name": "坂本 達也",
-      "team": "読売ジャイアンツ",
-      "kind": "捕手",
-      "development": true,
-      "positions": [
-        "捕"
-      ]
-    },
-    {
       "id": "81985152",
       "name": "篠﨑 国忠",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -6988,7 +5561,6 @@
       "name": "柴田 大地",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -6996,25 +5568,15 @@
       "name": "庄司 陽斗",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
-    },
-    {
-      "id": "83085152",
-      "name": "劉 致榮",
-      "team": "東北楽天ゴールデンイーグルス",
-      "kind": "投手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "83185134",
       "name": "山岡 泰輔",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7024,7 +5586,6 @@
       "name": "山口 廉王",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7034,7 +5595,6 @@
       "name": "横田 蒼和",
       "team": "埼玉西武ライオンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -7046,7 +5606,6 @@
       "name": "味谷 大誠",
       "team": "中日ドラゴンズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -7056,7 +5615,6 @@
       "name": "宮崎 一樹",
       "team": "北海道日本ハムファイターズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -7068,7 +5626,6 @@
       "name": "渡部 聖弥",
       "team": "埼玉西武ライオンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "三",
         "左"
@@ -7079,7 +5636,6 @@
       "name": "山村 崇嘉",
       "team": "埼玉西武ライオンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -7091,7 +5647,6 @@
       "name": "吉川 悠斗",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7101,7 +5656,6 @@
       "name": "横山 聖哉",
       "team": "オリックス・バファローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -7113,7 +5667,6 @@
       "name": "孫 易磊",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7123,7 +5676,6 @@
       "name": "リン",
       "team": "北海道日本ハムファイターズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -7133,7 +5685,6 @@
       "name": "高梨 雄平",
       "team": "読売ジャイアンツ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -7141,7 +5692,6 @@
       "name": "高橋 周平",
       "team": "中日ドラゴンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三"
@@ -7152,7 +5702,6 @@
       "name": "髙橋 遥人",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7162,7 +5711,6 @@
       "name": "佐藤 直樹",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -7174,7 +5722,6 @@
       "name": "新保 茉良",
       "team": "中日ドラゴンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -7186,7 +5733,6 @@
       "name": "笹川 吉康",
       "team": "福岡ソフトバンクホークス",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -7198,7 +5744,6 @@
       "name": "田中 千晴",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -7206,7 +5751,6 @@
       "name": "杉山 遙希",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7216,7 +5760,6 @@
       "name": "石橋 康太",
       "team": "中日ドラゴンズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "一",
         "左",
@@ -7228,20 +5771,9 @@
       "name": "石川 昂弥",
       "team": "中日ドラゴンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三"
-      ]
-    },
-    {
-      "id": "91195152",
-      "name": "安藤 銀杜",
-      "team": "埼玉西武ライオンズ",
-      "kind": "外野手",
-      "development": true,
-      "positions": [
-        "左"
       ]
     },
     {
@@ -7249,7 +5781,6 @@
       "name": "石上 泰輝",
       "team": "横浜DeNAベイスターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -7261,7 +5792,6 @@
       "name": "玉井 大翔",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -7269,7 +5799,6 @@
       "name": "荘司 宏太",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -7277,7 +5806,6 @@
       "name": "立石 正広",
       "team": "阪神タイガース",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -7289,7 +5817,6 @@
       "name": "内藤 鵬",
       "team": "オリックス・バファローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三"
@@ -7300,7 +5827,6 @@
       "name": "武田 陸玖",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7310,7 +5836,6 @@
       "name": "板山 祐太郎",
       "team": "中日ドラゴンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -7325,7 +5850,6 @@
       "name": "太田 椋",
       "team": "オリックス・バファローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -7337,7 +5861,6 @@
       "name": "上林 誠知",
       "team": "中日ドラゴンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -7345,19 +5868,10 @@
       ]
     },
     {
-      "id": "91395150",
-      "name": "茨木 佑太",
-      "team": "千葉ロッテマリーンズ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
-    },
-    {
       "id": "91395151",
       "name": "植田 将太",
       "team": "千葉ロッテマリーンズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -7367,7 +5881,6 @@
       "name": "岩城 颯空",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -7375,7 +5888,6 @@
       "name": "伊藤 優輔",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7385,7 +5897,6 @@
       "name": "上田 大河",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7395,7 +5906,6 @@
       "name": "濱田 太貴",
       "team": "阪神タイガース",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -7407,7 +5917,6 @@
       "name": "森 友哉",
       "team": "オリックス・バファローズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -7417,7 +5926,6 @@
       "name": "田内 真翔",
       "team": "横浜DeNAベイスターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -7429,7 +5937,6 @@
       "name": "成瀬 脩人",
       "team": "横浜DeNAベイスターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -7441,7 +5948,6 @@
       "name": "仲田 慶介",
       "team": "埼玉西武ライオンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -7456,7 +5962,6 @@
       "name": "西村 瑠伊斗",
       "team": "東京ヤクルトスワローズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "三",
         "中",
@@ -7469,7 +5974,6 @@
       "name": "甲斐 拓也",
       "team": "読売ジャイアンツ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -7479,7 +5983,6 @@
       "name": "岸田 行倫",
       "team": "読売ジャイアンツ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "一",
         "捕"
@@ -7490,7 +5993,6 @@
       "name": "岡本 駿",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7500,7 +6002,6 @@
       "name": "岡城 快生",
       "team": "阪神タイガース",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -7512,7 +6013,6 @@
       "name": "内山 壮真",
       "team": "東京ヤクルトスワローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "中",
@@ -7528,7 +6028,6 @@
       "name": "平沢 大河",
       "team": "埼玉西武ライオンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -7542,7 +6041,6 @@
       "name": "中村 優斗",
       "team": "東京ヤクルトスワローズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7552,25 +6050,15 @@
       "name": "藤田 健斗",
       "team": "阪神タイガース",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
-    },
-    {
-      "id": "91695152",
-      "name": "平口 寛人",
-      "team": "埼玉西武ライオンズ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "91695153",
       "name": "並木 秀尊",
       "team": "東京ヤクルトスワローズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右",
@@ -7582,7 +6070,6 @@
       "name": "林 琢真",
       "team": "横浜DeNAベイスターズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "三",
         "二",
@@ -7594,7 +6081,6 @@
       "name": "岸 孝之",
       "team": "東北楽天ゴールデンイーグルス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7604,7 +6090,6 @@
       "name": "小林 誠司",
       "team": "読売ジャイアンツ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -7614,7 +6099,6 @@
       "name": "菊地 ハルン",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7624,7 +6108,6 @@
       "name": "及川 雅貴",
       "team": "阪神タイガース",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -7632,7 +6115,6 @@
       "name": "工藤 泰己",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7642,7 +6124,6 @@
       "name": "是澤 涼輔",
       "team": "埼玉西武ライオンズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -7652,7 +6133,6 @@
       "name": "草加 勝",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7662,7 +6142,6 @@
       "name": "山田 哲人",
       "team": "東京ヤクルトスワローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -7674,7 +6153,6 @@
       "name": "山口 航輝",
       "team": "千葉ロッテマリーンズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "右",
@@ -7686,25 +6164,15 @@
       "name": "冨士 大和",
       "team": "埼玉西武ライオンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
-    },
-    {
-      "id": "91895152",
-      "name": "正木 悠馬",
-      "team": "埼玉西武ライオンズ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "91895153",
       "name": "二俣 翔一",
       "team": "広島東洋カープ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -7721,7 +6189,6 @@
       "name": "古市 尊",
       "team": "横浜DeNAベイスターズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -7731,7 +6198,6 @@
       "name": "益田 武尚",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -7739,7 +6205,6 @@
       "name": "藤田 悠太郎",
       "team": "福岡ソフトバンクホークス",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -7749,7 +6214,6 @@
       "name": "炭谷 銀仁朗",
       "team": "埼玉西武ライオンズ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -7759,7 +6223,6 @@
       "name": "佐野 恵太",
       "team": "横浜DeNAベイスターズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "一",
         "左"
@@ -7770,25 +6233,15 @@
       "name": "杉山 一樹",
       "team": "福岡ソフトバンクホークス",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
-    },
-    {
-      "id": "91995150",
-      "name": "小船 翼",
-      "team": "広島東洋カープ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "91995151",
       "name": "紅林 弘太郎",
       "team": "オリックス・バファローズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "遊"
       ]
@@ -7798,7 +6251,6 @@
       "name": "栗林 良吏",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7808,7 +6260,6 @@
       "name": "清水 叶人",
       "team": "広島東洋カープ",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -7818,7 +6269,6 @@
       "name": "ルケーシー",
       "team": "千葉ロッテマリーンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7828,7 +6278,6 @@
       "name": "山本 泰寛",
       "team": "中日ドラゴンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一",
         "三",
@@ -7841,7 +6290,6 @@
       "name": "森原 康平",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -7849,7 +6297,6 @@
       "name": "渡邉 陸",
       "team": "福岡ソフトバンクホークス",
       "kind": "捕手",
-      "development": false,
       "positions": [
         "捕"
       ]
@@ -7859,7 +6306,6 @@
       "name": "モイセエフ ニキータ",
       "team": "東京ヤクルトスワローズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "右",
         "左"
@@ -7870,7 +6316,6 @@
       "name": "森 陽樹",
       "team": "オリックス・バファローズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     },
     {
@@ -7878,7 +6323,6 @@
       "name": "丸山 和郁",
       "team": "東京ヤクルトスワローズ",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "中",
         "右"
@@ -7889,25 +6333,15 @@
       "name": "吉田 聖弥",
       "team": "中日ドラゴンズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
-    },
-    {
-      "id": "93395152",
-      "name": "オリバー",
-      "team": "埼玉西武ライオンズ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
     },
     {
       "id": "93395155",
       "name": "森 翔平",
       "team": "広島東洋カープ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7917,7 +6351,6 @@
       "name": "村田 怜音",
       "team": "埼玉西武ライオンズ",
       "kind": "内野手",
-      "development": false,
       "positions": [
         "一"
       ]
@@ -7927,7 +6360,6 @@
       "name": "古林 睿煬",
       "team": "北海道日本ハムファイターズ",
       "kind": "投手",
-      "development": false,
       "positions": [
         "投"
       ]
@@ -7937,26 +6369,16 @@
       "name": "山本 恵大",
       "team": "福岡ソフトバンクホークス",
       "kind": "外野手",
-      "development": false,
       "positions": [
         "右",
         "左"
       ]
     },
     {
-      "id": "93795152",
-      "name": "ムサ",
-      "team": "埼玉西武ライオンズ",
-      "kind": "投手",
-      "development": true,
-      "positions": []
-    },
-    {
       "id": "93995152",
       "name": "レイノルズ",
       "team": "横浜DeNAベイスターズ",
       "kind": "投手",
-      "development": false,
       "positions": []
     }
   ]

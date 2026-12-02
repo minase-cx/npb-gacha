@@ -62,9 +62,8 @@ def roster(team_code):
     players = []
     for section in page.select("#tedivmaintbl .rosterSub"):
         heading = section.get_text(strip=True)
-        if not heading.endswith(("支配下選手", "育成選手")):
+        if not heading.endswith("支配下選手"):
             continue
-        development = heading.endswith("育成選手")
         kind = None
         table = section.find_next_sibling(class_="rosterdivlisttbl")
         for row in table.select("tr.rosterMainHead, tr.rosterPlayer"):
@@ -79,7 +78,7 @@ def roster(team_code):
             if pid is None:
                 raise ValueError(f"Missing official profile in {path}: {row.get_text(' ', strip=True)}")
             players.append(dict(id=pid, name=" ".join(name.text.split()), team=team,
-                                kind=kind, development=development))
+                                kind=kind))
     if len(players) < 55:
         raise ValueError(f"Incomplete roster: {path} ({len(players)})")
     return season, players
@@ -98,7 +97,7 @@ def registration_dates(path, today):
         pid = player_id(name)
         if pid is None or not team:
             continue
-        code = re.fullmatch(r"registered(?:dev)?_([a-z]+)\.html", Path(urlparse(team["href"]).path).name)
+        code = re.fullmatch(r"registered_([a-z]+)\.html", Path(urlparse(team["href"]).path).name)
         if not code:
             raise ValueError(f"Unknown team in announcement: {team['href']}")
         event_date = datetime.strptime(cell.get_text(strip=True), "%Y/%m/%d").date()
@@ -109,21 +108,11 @@ def registration_dates(path, today):
 
 
 def active_roster(rosters, season, today, executor):
-    paths = [
-        f"/announcement/{season}/{prefix}_{action}.html"
-        for prefix in ("pn", "pndev")
-        for action in ("released", "registered")
-    ]
-    senior_release, senior_registration, dev_release, dev_registration = executor.map(
-        lambda path: registration_dates(path, today), paths
-    )
+    paths = [f"/announcement/{season}/pn_{action}.html" for action in ("released", "registered")]
+    release, registration = executor.map(lambda path: registration_dates(path, today), paths)
     players = []
     for team_code, (_, members) in zip(TEAMS, rosters, strict=True):
         for player in members:
-            release, registration = (
-                (dev_release, dev_registration) if player["development"]
-                else (senior_release, senior_registration)
-            )
             key = (team_code, player["id"])
             if key not in release or registration.get(key, date.min) > release[key]:
                 players.append(player)

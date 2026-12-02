@@ -14,14 +14,6 @@ main {
   padding: 20px clamp(12px, 4vw, 30px) 24px;
 }
 
-.back {
-  display: inline-block;
-  margin-bottom: 12px;
-  color: #e7eee8;
-  font-size: .86rem;
-  text-underline-offset: .2em;
-}
-
 article {
   padding: clamp(14px, 4vw, 28px);
   background: #fbf7e9;
@@ -101,16 +93,6 @@ tbody th {
 .player-name { font-weight: 700; }
 .team { width: 39%; }
 
-.development {
-  display: inline-block;
-  padding: 0 3px;
-  border: 1px solid #b08b68;
-  color: #68472c;
-  font-size: .65rem;
-  font-weight: 600;
-  white-space: nowrap;
-}
-
 #starter:not(:empty) {
   border-top: 3px double #918875;
   background: #e9e2ce;
@@ -129,8 +111,10 @@ footer a { color: inherit; text-underline-offset: .16em; }
   display: grid;
   grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
   gap: 8px;
-  margin-top: 14px;
+  margin: 0 0 12px;
 }
+
+.actions:has(#share[hidden]) { grid-template-columns: minmax(0, 1fr); }
 
 button {
   min-height: 44px;

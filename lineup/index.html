@@ -9,14 +9,17 @@
 </head>
 <body>
   <main>
-    <a class="back" href="../">← 選手ガチャ</a>
     <article aria-labelledby="title">
       <header>
         <h1 id="title">プロ野球スタメンガチャ</h1>
         <p class="format">12球団混合 <span>／</span> DH制</p>
       </header>
       <p id="status" role="status">選手データを読み込んでいます。</p>
-      <table aria-label="スターティングオーダー">
+      <div class="actions">
+        <button id="draw" disabled>ガチャをひく</button>
+        <button id="share" hidden>Xで共有</button>
+      </div>
+      <table id="lineup-table" aria-label="スターティングオーダー" hidden>
         <thead>
           <tr>
             <th scope="col">打順</th>
@@ -34,10 +37,6 @@
         <span id="source-note"></span>
       </footer>
     </article>
-    <div class="actions">
-      <button id="draw" disabled>スタメンを再抽選</button>
-      <button id="share" disabled>Xで共有</button>
-    </div>
     <p class="disclaimer">非公式ファンサイト</p>
   </main>
 </body>
