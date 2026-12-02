@@ -1,0 +1,67 @@
+name: Update NPB lineup data
+
+on:
+  schedule:
+    - cron: '17 21 * * *' # 06:17 JST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-lineup
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - name: Restore official box score cache
+        id: scores
+        uses: actions/cache/restore@v4
+        with:
+          path: .lineup-cache.json
+          key: lineup-box-scores-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: lineup-box-scores-v1-
+      - name: Refresh roster and verify the draw
+        run: |
+          python -m pip install requests beautifulsoup4 lxml
+          python scripts/collect_lineup.py
+          node --test scripts/test_lineup.mjs
+      - name: Save official box score cache
+        if: always() && hashFiles('.lineup-cache.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .lineup-cache.json
+          key: ${{ steps.scores.outputs.cache-primary-key }}
+      - name: Commit lineup data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add lineup/players.json
+          if ! git diff --cached --quiet; then
+            git commit -m "data: refresh official NPB lineup data"
+            git push
+          fi
+      - name: Request a Pages rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          published="$(gh api "repos/$GH_REPO/pages" --jq '.html_url')lineup/players.json"
+          if [ "$GITHUB_EVENT_NAME" = schedule ] &&
+            curl --fail --silent --location "$published" -o "$RUNNER_TEMP/lineup-published.json" &&
+            cmp -s lineup/players.json "$RUNNER_TEMP/lineup-published.json"; then
+            exit 0
+          fi
+          gh api --method POST "repos/$GH_REPO/pages/builds"
