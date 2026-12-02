@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { drawLineup, positions } from '../lineup/draw.js';
+import { drawLineup, playersForLeague, positions } from '../lineup/draw.js';
 
 const { players, game_count: gameCount } = JSON.parse(
   readFileSync(new URL('../lineup/players.json', import.meta.url), 'utf8'),
@@ -56,4 +56,23 @@ test('reassigns a multi-position player when two slots draw the same candidate',
   ];
   assert.equal(new Set(drawLineup(input, () => 0.99).map(p => p.id)).size, 10);
   assert.equal(drawLineup(input.filter(p => p.id !== '4')), null);
+});
+
+test('league selection partitions the 12 teams and both leagues can field a lineup', () => {
+  const teams = pool => new Set(pool.map(player => player.team));
+  const central = playersForLeague(players, 'central');
+  const pacific = playersForLeague(players, 'pacific');
+  const mixed = playersForLeague(players, 'mixed');
+  assert.equal(teams(central).size, 6);
+  assert.equal(teams(pacific).size, 6);
+  assert.equal(new Set([...teams(central), ...teams(pacific)]).size, 12);
+  assert.equal(central.length + pacific.length, players.length);
+  assert.equal(mixed.length, players.length);
+  assert.ok(teams(central).has('読売ジャイアンツ'));
+  assert.ok(teams(pacific).has('福岡ソフトバンクホークス'));
+  for (const pool of [central, pacific]) {
+    const lineup = drawLineup(pool);
+    assert.equal(lineup.length, 10);
+    assert.ok(lineup.every(player => pool.includes(ids.get(player.id))));
+  }
 });

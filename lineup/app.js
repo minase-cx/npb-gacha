@@ -1,4 +1,4 @@
-import { drawLineup, positions } from './draw.js?v=3';
+import { drawLineup, playersForLeague, positions } from './draw.js?v=4';
 
 const status = document.querySelector('#status');
 const sourceNote = document.querySelector('#source-note');
@@ -6,9 +6,12 @@ const table = document.querySelector('#lineup-table');
 const order = document.querySelector('#order');
 const starter = document.querySelector('#starter');
 const draw = document.querySelector('#draw');
+const leagueButtons = [...document.querySelectorAll('[data-league]')];
+const actions = document.querySelector('.actions');
 const share = document.querySelector('#share');
 
-let players;
+let data;
+let activeLeague;
 let result;
 
 function rowFor(player, battingOrder) {
@@ -35,38 +38,48 @@ function rowFor(player, battingOrder) {
   return row;
 }
 
-function redraw() {
-  const firstDraw = !result;
-  result = drawLineup(players);
-  if (!result) {
-    status.textContent = '全守備位置を満たせる選手データがありません。';
-    players = undefined;
-    return;
+async function drawForLeague(league) {
+  const controls = [...leagueButtons, draw, share];
+  controls.forEach(button => { button.disabled = true; });
+  try {
+    if (!data) {
+      status.textContent = '選手データを読み込んでいます。';
+      data = await loadPlayers();
+    }
+
+    const players = playersForLeague(data.players, league);
+    const lineup = drawLineup(players);
+    if (!lineup) {
+      data = undefined;
+      status.textContent = '選んだ区分で全守備位置を満たせる選手データがありません。';
+      return;
+    }
+
+    const reroll = activeLeague === league;
+    result = lineup;
+    activeLeague = league;
+    order.textContent = '';
+    starter.textContent = '';
+    order.append(...result.slice(0, 9).map((player, i) => rowFor(player, i + 1)));
+    starter.append(rowFor(result[9], '—'));
+    table.hidden = false;
+    actions.hidden = false;
+    leagueButtons.forEach(button => {
+      button.setAttribute('aria-pressed', String(button.dataset.league === league));
+    });
+    sourceNote.textContent = `${data.first_record_season}〜${data.season}年の試合記録・対象選手${players.length}人`;
+    status.textContent = reroll ? 'スタメンを再抽選しました。' : 'スタメンを抽選しました。';
+  } catch {
+    status.textContent = '選手データを読み込めませんでした。もう一度お試しください。';
+  } finally {
+    controls.forEach(button => { button.disabled = false; });
   }
-  order.textContent = '';
-  starter.textContent = '';
-  order.append(...result.slice(0, 9).map((player, i) => rowFor(player, i + 1)));
-  starter.append(rowFor(result[9], '—'));
-  table.hidden = false;
-  share.hidden = false;
-  draw.textContent = 'スタメンを再抽選';
-  status.textContent = firstDraw ? 'スタメンを抽選しました。' : 'スタメンを再抽選しました。';
 }
 
-draw.addEventListener('click', async () => {
-  draw.disabled = true;
-  try {
-    if (!players) {
-      status.textContent = '選手データを読み込んでいます。';
-      await loadPlayers();
-    }
-    redraw();
-  } catch {
-    status.textContent = '選手データを読み込めませんでした。もう一度ガチャをひいてください。';
-  } finally {
-    draw.disabled = false;
-  }
+leagueButtons.forEach(button => {
+  button.addEventListener('click', () => drawForLeague(button.dataset.league));
 });
+draw.addEventListener('click', () => drawForLeague(activeLeague));
 share.addEventListener('click', () => {
   const text = ['プロ野球スタメンガチャ', ...result.map((player, i) =>
     [i === 9 ? '先発' : i + 1, player.pos === '投' ? '' : positions[player.pos],
@@ -84,9 +97,9 @@ async function loadPlayers() {
       signal: controller.signal,
     });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const data = await response.json();
-    players = data.players.filter(player => !player.development);
-    sourceNote.textContent = `${data.first_record_season}〜${data.season}年の試合記録・対象選手${players.length}人`;
+    const roster = await response.json();
+    if (!Array.isArray(roster.players)) throw new Error('Invalid roster');
+    return roster;
   } finally {
     clearTimeout(timeout);
   }

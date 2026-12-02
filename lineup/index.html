@@ -4,20 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>プロ野球スタメンガチャ</title>
-  <link rel="stylesheet" href="./style.css?v=3">
-  <script type="module" src="./app.js?v=3"></script>
+  <link rel="stylesheet" href="./style.css?v=4">
+  <script type="module" src="./app.js?v=4"></script>
 </head>
 <body>
   <main>
     <article aria-labelledby="title">
       <header>
         <h1 id="title">プロ野球スタメンガチャ</h1>
-        <p class="format">12球団混合 <span>／</span> DH制</p>
+        <p class="format">DH制</p>
       </header>
       <p id="status" role="status"></p>
-      <div class="actions">
-        <button id="draw" type="button">ガチャをひく</button>
-        <button id="share" type="button" hidden>Xで共有</button>
+      <div class="league-options" role="group" aria-label="抽選するリーグ">
+        <button type="button" data-league="central" aria-pressed="false">セリーグ</button>
+        <button type="button" data-league="pacific" aria-pressed="false">パリーグ</button>
+        <button type="button" data-league="mixed" aria-pressed="false">混合</button>
       </div>
       <table id="lineup-table" aria-label="スターティングオーダー" hidden>
         <thead>
@@ -31,6 +32,10 @@
         <tbody id="order"></tbody>
         <tbody id="starter"></tbody>
       </table>
+      <div class="actions" hidden>
+        <button id="draw" type="button">スタメンを再抽選</button>
+        <button id="share" type="button">Xで共有</button>
+      </div>
       <footer>
         <a href="https://npb.jp/bis/teams/">NPB公式選手一覧</a>・
         <a href="https://npb.jp/bis/">NPB公式試合記録</a>

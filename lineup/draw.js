@@ -3,6 +3,23 @@ export const positions = {
   左: '左翼', 中: '中堅', 右: '右翼', 指: 'DH', 投: '先発投手',
 };
 
+const leagueTeams = {
+  central: new Set([
+    '読売ジャイアンツ', '阪神タイガース', '横浜DeNAベイスターズ',
+    '広島東洋カープ', '東京ヤクルトスワローズ', '中日ドラゴンズ',
+  ]),
+  pacific: new Set([
+    '福岡ソフトバンクホークス', '北海道日本ハムファイターズ', 'オリックス・バファローズ',
+    '東北楽天ゴールデンイーグルス', '埼玉西武ライオンズ', '千葉ロッテマリーンズ',
+  ]),
+};
+
+export function playersForLeague(players, league) {
+  return players.filter(player => !player.development && (
+    league === 'mixed' || leagueTeams[league].has(player.team)
+  ));
+}
+
 function shuffle(items, random) {
   const shuffled = [...items];
   for (let i = shuffled.length - 1; i > 0; i--) {

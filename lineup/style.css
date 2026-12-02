@@ -43,8 +43,6 @@ h1 {
   font-size: .78rem;
 }
 
-.format span { color: #80513b; }
-
 #status {
   min-height: 1.5em;
   margin: 9px 0;
@@ -107,14 +105,20 @@ footer {
 footer a { color: inherit; text-underline-offset: .16em; }
 #source-note { display: block; }
 
-.actions {
+.league-options, .actions:not([hidden]) {
   display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
   gap: 8px;
-  margin: 0 0 12px;
 }
 
-.actions:has(#share[hidden]) { grid-template-columns: minmax(0, 1fr); }
+.league-options {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 12px;
+}
+
+.actions:not([hidden]) {
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  margin-top: 12px;
+}
 
 button {
   min-height: 44px;
@@ -128,7 +132,7 @@ button {
   cursor: pointer;
 }
 
-#share { background: #17382f; color: #f5ead0; }
+button[aria-pressed="true"], #share { background: #17382f; color: #f5ead0; }
 button:hover:not(:disabled) { filter: brightness(1.12); }
 button:disabled { opacity: .6; cursor: default; }
 :focus-visible { outline: 2px solid #ae662f; outline-offset: 3px; }
